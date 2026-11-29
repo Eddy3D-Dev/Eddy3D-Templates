@@ -105,22 +105,22 @@
             </chunk>
             <chunk name="Library" index="3">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Palm, Version=1.24.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.24.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Palm, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Eddy3D Authors</item>
                 <item name="Id" type_name="gh_guid" type_code="9">7c2e8a15-4d93-46b7-a0f1-9e5b3c68d247</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D-PALM</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.24.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="4">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.24.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.24.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10"></item>
                 <item name="Id" type_name="gh_guid" type_code="9">82b21a65-da8f-433c-93fb-f9814609e1d6</item>
                 <item name="Name" type_name="gh_string" type_code="10">Outdoor</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.24.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
               </items>
             </chunk>
           </chunks>
@@ -215,7 +215,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">c8158228-c287-42da-85f0-bc0d44c29211</item>
                     <item name="Name" type_name="gh_string" type_code="10">Download Weather</item>
@@ -637,7 +639,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">02f57b52-5d56-4cf1-a411-2909d95c054e</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Domain</item>
@@ -1175,7 +1179,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">1df13c1e-5060-46ff-a367-b054f3445a79</item>
                     <item name="LidarSiteInputLayoutVersion" type_name="gh_int32" type_code="3">4</item>
@@ -1329,7 +1335,7 @@ Version 1.24.0.827</item>
                     </chunk>
                     <chunk name="param_input" index="4">
                       <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Where the LiDAR comes from. Auto: AHN inside the Netherlands, swissSURFACE3D, Bavaria, IGN LiDAR HD, Scotland's National LiDAR Programme, Estonia, Denmark, Slovenia, Saxony, Luxembourg, Brussels, Navarra or Spain's PNOA where the site lies in one, else USGS 3DEP (its newest project over the site). Browse… picks one dataset: "3DEP &lt;project&gt;" reads that project, "AHN &lt;sheet&gt;" reads AHN. NOAA Digital Coast is asked for by name, never by Auto: county and city surveys on the US coasts and the Great Lakes, often newer and denser than 3DEP and with a building class ("NOAA &lt;id&gt;" reads one dataset). Or type an http(s) URL of any LAS/LAZ file (metric coordinates): it is downloaded once into the cache and cropped around Cloud Centre. Or the full path of a LAS/LAZ (or x y z [class] text) file on this machine — your own survey: it is read in place and cropped the same way; press Re-run after replacing the file.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Where the LiDAR comes from. Auto: AHN inside the Netherlands; swissSURFACE3D, Bavaria, Saxony, NRW, IGN LiDAR HD, Scotland, England (DEFRA), Dublin, Estonia, Latvia, Lithuania, Finland, Denmark, Poland (GUGiK), Slovenia, Luxembourg, Brussels, Flanders, Wallonia, Navarra, Spain PNOA (3rd and 2nd coverage) or São Paulo M3DC where the site lies in one; else USGS 3DEP (United States) or CanElevation (Canada). Browse… picks one dataset: "3DEP &lt;project&gt;" reads that project, "AHN &lt;sheet&gt;" reads AHN. NOAA Digital Coast is asked for by name, never by Auto: county and city surveys on the US coasts and the Great Lakes, often newer and denser than 3DEP and with a building class ("NOAA &lt;id&gt;" reads one dataset). Or type an http(s) URL of any LAS/LAZ file (metric coordinates): it is downloaded once into the cache and cropped around Cloud Centre. Or the full path of a LAS/LAZ (or x y z [class] text) file on this machine — your own survey: it is read in place and cropped the same way; press Re-run after replacing the file.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">baf22447-8c58-443d-b5ac-58e0f1252486</item>
                         <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
                         <item name="Name" type_name="gh_string" type_code="10">Source</item>
@@ -1351,7 +1357,18 @@ NOAA Digital Coast (USA)
 Navarra (Spain)
 Kanton Zürich (Switzerland)
 Luxembourg
-Brussels (Belgium)</item>
+Brussels (Belgium)
+DEFRA National LiDAR (England)
+GUGiK ALS (Poland)
+NLS Laser Scanning (Finland)
+LGIA LiDAR (Latvia)
+NŽT LiDAR (Lithuania)
+DHMV II (Flanders, Belgium)
+SPW LiDAR (Wallonia, Belgium)
+Dublin City 2015 (Ireland)
+North Rhine-Westphalia (Germany)
+CanElevation (Canada)
+GeoSampa M3DC (São Paulo, Brazil)</item>
                         <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                         <item name="Value" type_name="gh_string" type_code="10">Auto</item>
                       </items>
@@ -2064,7 +2081,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">c2ce5a1b-c8cf-475a-b5d3-e1f61ad3f0ea</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Land Cover</item>
@@ -2366,20 +2385,22 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">6c9f18ed-20af-4edb-ab39-b655000f5edf</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Settings</item>
                     <item name="NickName" type_name="gh_string" type_code="10">PALM Settings</item>
                   </items>
-                  <chunks count="15">
+                  <chunks count="16">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>1130</X>
-                          <Y>3049</Y>
+                          <Y>3039</Y>
                           <W>197</W>
-                          <H>244</H>
+                          <H>264</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>1236</X>
@@ -2401,13 +2422,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3051</Y>
+                              <Y>3041</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3061</Y>
+                              <Y>3051</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2447,13 +2468,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3071</Y>
+                              <Y>3061</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3081</Y>
+                              <Y>3071</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2493,13 +2514,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3091</Y>
+                              <Y>3081</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3101</Y>
+                              <Y>3091</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2539,13 +2560,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3111</Y>
+                              <Y>3101</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3121</Y>
+                              <Y>3111</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2585,13 +2606,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3131</Y>
+                              <Y>3121</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3141</Y>
+                              <Y>3131</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2631,13 +2652,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3151</Y>
+                              <Y>3141</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3161</Y>
+                              <Y>3151</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2677,13 +2698,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3171</Y>
+                              <Y>3161</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3181</Y>
+                              <Y>3171</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2723,13 +2744,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3191</Y>
+                              <Y>3181</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3201</Y>
+                              <Y>3191</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2770,13 +2791,13 @@ Version 1.24.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3211</Y>
+                              <Y>3201</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3221</Y>
+                              <Y>3211</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2854,13 +2875,13 @@ t_soil</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3231</Y>
+                              <Y>3221</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3241</Y>
+                              <Y>3231</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2893,13 +2914,13 @@ t_soil</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3251</Y>
+                              <Y>3241</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
-                              <Y>3261</Y>
+                              <Y>3251</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2939,13 +2960,39 @@ t_soil</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1132</X>
-                              <Y>3271</Y>
+                              <Y>3261</Y>
                               <W>89</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1178</X>
+                              <Y>3271</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="param_input" index="12">
+                      <items count="6">
+                        <item name="Description" type_name="gh_string" type_code="10">Optional ABL Flow, Uniform Flow, or WRF ABL (IAblBoundary). Wired, its reference speed and wind direction override Wind Speed and Wind Direction.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a0e06432-2e5f-4eab-8aa6-069d93d2d933</item>
+                        <item name="Name" type_name="gh_string" type_code="10">ABL</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">ABL</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>1132</X>
                               <Y>3281</Y>
+                              <W>89</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>1178</X>
+                              <Y>3291</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2965,13 +3012,13 @@ t_soil</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1269</X>
-                              <Y>3051</Y>
+                              <Y>3041</Y>
                               <W>56</W>
-                              <H>120</H>
+                              <H>130</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1297</X>
-                              <Y>3111</Y>
+                              <Y>3106</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2994,11 +3041,11 @@ t_soil</item>
                               <X>1269</X>
                               <Y>3171</Y>
                               <W>56</W>
-                              <H>120</H>
+                              <H>130</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1297</X>
-                              <Y>3231</Y>
+                              <Y>3236</Y>
                             </item>
                           </items>
                         </chunk>
@@ -3086,7 +3133,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="GroundPhoto" type_name="gh_bool" type_code="1">true</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">a6b66c00-16c7-4fe5-8ef9-79daaa193c9a</item>
@@ -4364,7 +4413,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">7796a083-1d5b-4f9c-bd29-661caef7ae1f</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Run</item>
@@ -4798,7 +4849,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">038ed9b5-3772-4569-9631-7ca57c030f2e</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Progress</item>
                     <item name="NickName" type_name="gh_string" type_code="10">PALM Progress</item>
@@ -5142,7 +5195,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">48b27d96-d0b8-4e36-a81c-c8e153619a06</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Results</item>
                     <item name="NickName" type_name="gh_string" type_code="10">PALM Results</item>
@@ -5613,7 +5668,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">ea6402c0-2cde-4324-9f49-39c79f6729f1</item>
                     <item name="Name" type_name="gh_string" type_code="10">PALM Case</item>
@@ -5793,7 +5850,7 @@ Version 1.24.0.827</item>
                     <chunk name="param_input" index="4">
                       <items count="8">
                         <item name="Access" type_name="gh_int32" type_code="3">2</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Tree crown volumes (closed meshes/Breps); each, and each separate piece of a joined mesh, becomes leaf area density between its bottom and top. Branches are flattened.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Tree crown volumes (closed meshes/Breps, Outdoor Trees, or Outdoor+ Vegetation Regions); each crown becomes leaf area density between its bottom and top, using each tree's own LAD when Leaf Area Density is unwired. Branches are flattened.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">27191d31-f89c-4f7e-b3bf-7dcd5067ac47</item>
                         <item name="Name" type_name="gh_string" type_code="10">Trees</item>
                         <item name="NickName" type_name="gh_string" type_code="10">Trees</item>
@@ -6798,7 +6855,9 @@ Version 1.22.1.827
 
 Version 1.23.0.827
 
-Version 1.24.0.827</item>
+Version 1.24.0.827
+
+Version 1.25.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">dec9fa8f-7c83-4f57-9ae1-9c1298542cff</item>
                     <item name="Name" type_name="gh_string" type_code="10">Site Picker</item>
