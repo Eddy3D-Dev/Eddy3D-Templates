@@ -63,6 +63,14 @@
     "Needs": "Nothing to install; Download Weather needs internet. Runtime: seconds.",
     "Edit": "Station name panel (Istanbul by default); the size panel (100) scales every chart."
   },
+  "RepresentativeDays.ghx": {
+    "Purpose": "The few days that stand for a whole weather year, so a costly study runs on those instead of 365.",
+    "Fidelity": "Screening - clusters the weather file as recorded; no simulation. Cite: Manapragada and Pignatta 2026, Building and Environment 304:114998.",
+    "Method": "ReCliDaR clusters 365 days on eight hourly variables (k-means, Gaussian mixture or Ward), picks 2 to 5 clusters, returns each medoid day.",
+    "Result": "Panels list each representative day, its 24 hours of the year and the days it stands for; files land in the Result Folder.",
+    "Needs": "Nothing to install; Download Weather needs internet. Runtime: seconds.",
+    "Edit": "Station panel and Algorithm, then press Run. Wire Hours of Year into a study's hours input; weight its results by Weights."
+  },
   "WRF.ghx": {
     "Purpose": "Site weather for Atlanta from a regional WRF run driven by GFS forecasts.",
     "Fidelity": "Experimental - mesoscale workflow; 3 km nest on low-resolution geography.",
