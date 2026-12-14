@@ -118,22 +118,22 @@
             </chunk>
             <chunk name="Library" index="3">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10"></item>
                 <item name="Id" type_name="gh_guid" type_code="9">82b21a65-da8f-433c-93fb-f9814609e1d6</item>
                 <item name="Name" type_name="gh_string" type_code="10">Outdoor</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="4">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Eddy3D Authors</item>
                 <item name="Id" type_name="gh_guid" type_code="9">a3f7d2c4-9b18-4e56-8a2f-1d6c0b9e4f30</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D-Radiance</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
               </items>
             </chunk>
           </chunks>
@@ -431,7 +431,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">7e540e8a-5767-4da3-b9cc-77746c2df18b</item>
                     <item name="Name" type_name="gh_string" type_code="10">Sky Exposure</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Sky Exposure</item>
@@ -555,7 +557,7 @@ Version 1.25.0.827</item>
                     </chunk>
                     <chunk name="param_input" index="3">
                       <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree when its natives load, else the OpenCL GPU when a device answers, else the managed BVH. GPU: the OpenCL GPU (pays off on many positions); a fallback to Auto is reported, never silent.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree for smaller grids (&lt; 4,000 positions) and the OpenCL GPU for larger grids (4,000+ positions), falling back to Embree / managed BVH when unavailable. GPU: force the OpenCL GPU; a fallback to Auto is reported, never silent.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">19b92deb-55f1-4f56-88f7-456d4b43ba9b</item>
                         <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
                         <item name="Name" type_name="gh_string" type_code="10">Engine</item>
@@ -986,7 +988,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">9129aa92-f561-48ab-9d9c-c53bd4c262e0</item>
                     <item name="Name" type_name="gh_string" type_code="10">Download Weather</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Download Weather</item>
@@ -1402,20 +1406,22 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">a1322c0f-5b7e-48e6-9835-bf38ae9f2cf3</item>
                     <item name="Name" type_name="gh_string" type_code="10">Solar Irradiation</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Solar Irradiation</item>
                     <item name="SolarIrradiationInputLayoutVersion" type_name="gh_int32" type_code="3">2</item>
                   </items>
-                  <chunks count="20">
+                  <chunks count="21">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>1320</X>
-                          <Y>1092</Y>
+                          <Y>1082</Y>
                           <W>209</W>
-                          <H>264</H>
+                          <H>284</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>1439</X>
@@ -1439,13 +1445,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1094</Y>
+                              <Y>1084</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1104</Y>
+                              <Y>1094</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1467,13 +1473,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1114</Y>
+                              <Y>1104</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1124</Y>
+                              <Y>1114</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1495,13 +1501,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1134</Y>
+                              <Y>1124</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1144</Y>
+                              <Y>1134</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1522,13 +1528,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1154</Y>
+                              <Y>1144</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1164</Y>
+                              <Y>1154</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1549,13 +1555,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1174</Y>
+                              <Y>1164</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1184</Y>
+                              <Y>1174</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1575,13 +1581,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1194</Y>
+                              <Y>1184</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1204</Y>
+                              <Y>1194</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1623,13 +1629,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1214</Y>
+                              <Y>1204</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1224</Y>
+                              <Y>1214</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1649,13 +1655,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1234</Y>
+                              <Y>1224</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1244</Y>
+                              <Y>1234</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1695,13 +1701,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1254</Y>
+                              <Y>1244</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1264</Y>
+                              <Y>1254</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1741,13 +1747,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1274</Y>
+                              <Y>1264</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1284</Y>
+                              <Y>1274</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1776,7 +1782,7 @@ Version 1.25.0.827</item>
                     <chunk name="param_input" index="10">
                       <items count="8">
                         <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Optional canopy layers from the Canopy component. Vegetation here attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Optional canopy layers from the Canopy component. Under the Sun + isotropic sky, vegetation attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Under a cumulative sky it attenuates every sky patch as well, with its leaf season. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">8cd7acd0-95d5-4210-9e5f-624963b806f5</item>
                         <item name="Name" type_name="gh_string" type_code="10">Canopy</item>
                         <item name="NickName" type_name="gh_string" type_code="10">Canopy</item>
@@ -1789,13 +1795,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1294</Y>
+                              <Y>1284</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1304</Y>
+                              <Y>1294</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1820,13 +1826,13 @@ GPU</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1314</Y>
+                              <Y>1304</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1324</Y>
+                              <Y>1314</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1873,13 +1879,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1322</X>
-                              <Y>1334</Y>
+                              <Y>1324</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1374.5</X>
-                              <Y>1344</Y>
+                              <Y>1334</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1906,6 +1912,59 @@ Winter solstice (21 Dec)</item>
                         </chunk>
                       </chunks>
                     </chunk>
+                    <chunk name="param_input" index="13">
+                      <items count="9">
+                        <item name="Description" type_name="gh_string" type_code="10">Sun + isotropic sky (default): every sun sample traced, the sky an isotropic dome scaled by Sky View. Cumulative sky: the period's Perez all-weather sky and sun binned onto a Tregenza (145) or Reinhart (577, 2305) dome — Radiance's gendaymtx, Ladybug's incident-radiation sky — and ONE ray per patch, the sky's obstruction traced. A year takes 145 rays a point against ~4,400 hourly suns; the price is that each hour's sun is spread over the four nearest patches, so a shadow edge blurs by about a patch (12°, 6°, 3°). Timestep and Sky View are not used by a cumulative sky.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">42b186f5-04b6-41d2-8622-200531dc486c</item>
+                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                        <item name="Name" type_name="gh_string" type_code="10">Sky</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Sky</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="Options" type_name="gh_string" type_code="10">Sun + isotropic sky
+Cumulative sky (145)
+Cumulative sky (577)
+Cumulative sky (2305)</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_string" type_code="10">Sun + isotropic sky</item>
+                      </items>
+                      <chunks count="2">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>1322</X>
+                              <Y>1344</Y>
+                              <W>102</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>1374.5</X>
+                              <Y>1354</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                        <chunk name="PersistentData">
+                          <items count="1">
+                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Branch" index="0">
+                              <items count="2">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Item" index="0">
+                                  <items count="2">
+                                    <item name="null_string" type_name="gh_bool" type_code="1">false</item>
+                                    <item name="string" type_name="gh_string" type_code="10">Sun + isotropic sky</item>
+                                  </items>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
                     <chunk name="param_output" index="0">
                       <items count="7">
                         <item name="Access" type_name="gh_int32" type_code="3">1</item>
@@ -1921,13 +1980,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1472</X>
-                              <Y>1094</Y>
+                              <Y>1084</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>46</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1115.6666</Y>
+                              <Y>1107.3334</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1948,13 +2007,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1472</X>
-                              <Y>1137</Y>
+                              <Y>1130</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1159</Y>
+                              <Y>1154</Y>
                             </item>
                           </items>
                         </chunk>
@@ -1975,13 +2034,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1472</X>
-                              <Y>1180</Y>
+                              <Y>1177</Y>
                               <W>55</W>
-                              <H>44</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1202.3333</Y>
+                              <Y>1200.6667</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2004,11 +2063,11 @@ Winter solstice (21 Dec)</item>
                               <X>1472</X>
                               <Y>1224</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>46</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1245.6666</Y>
+                              <Y>1247.3334</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2029,13 +2088,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1472</X>
-                              <Y>1267</Y>
+                              <Y>1270</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1289</Y>
+                              <Y>1294</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2055,13 +2114,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1472</X>
-                              <Y>1310</Y>
+                              <Y>1317</Y>
                               <W>55</W>
-                              <H>44</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1499.5</X>
-                              <Y>1332.3333</Y>
+                              <Y>1340.6667</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2144,20 +2203,22 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">f9591696-4035-4f7e-af56-8fa97b3737aa</item>
                     <item name="Name" type_name="gh_string" type_code="10">Solar Irradiation</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Solar Irradiation</item>
                     <item name="SolarIrradiationInputLayoutVersion" type_name="gh_int32" type_code="3">2</item>
                   </items>
-                  <chunks count="20">
+                  <chunks count="21">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>1280</X>
-                          <Y>1741</Y>
+                          <Y>1731</Y>
                           <W>209</W>
-                          <H>264</H>
+                          <H>284</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>1399</X>
@@ -2181,13 +2242,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1743</Y>
+                              <Y>1733</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1753</Y>
+                              <Y>1743</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2209,13 +2270,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1763</Y>
+                              <Y>1753</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1773</Y>
+                              <Y>1763</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2237,13 +2298,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1783</Y>
+                              <Y>1773</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1793</Y>
+                              <Y>1783</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2264,13 +2325,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1803</Y>
+                              <Y>1793</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1813</Y>
+                              <Y>1803</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2291,13 +2352,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1823</Y>
+                              <Y>1813</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1833</Y>
+                              <Y>1823</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2317,13 +2378,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1843</Y>
+                              <Y>1833</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1853</Y>
+                              <Y>1843</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2365,13 +2426,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1863</Y>
+                              <Y>1853</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1873</Y>
+                              <Y>1863</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2391,13 +2452,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1883</Y>
+                              <Y>1873</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1893</Y>
+                              <Y>1883</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2437,13 +2498,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1903</Y>
+                              <Y>1893</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1913</Y>
+                              <Y>1903</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2483,13 +2544,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1923</Y>
+                              <Y>1913</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1933</Y>
+                              <Y>1923</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2518,7 +2579,7 @@ Version 1.25.0.827</item>
                     <chunk name="param_input" index="10">
                       <items count="8">
                         <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Optional canopy layers from the Canopy component. Vegetation here attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Optional canopy layers from the Canopy component. Under the Sun + isotropic sky, vegetation attenuates the BEAM only — the isotropic sky term is unaffected, because a canopy that dims the sun also blocks sky, and the sky view fraction already accounts for it if you measured SVF with the canopy in place. Under a cumulative sky it attenuates every sky patch as well, with its leaf season. Geometry wired straight in (a tree mesh) gets the Canopy component's defaults: crowns passing 20 % of the beam, in leaf all year.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">ff25e556-3427-4c6a-bb16-859144eb9fab</item>
                         <item name="Name" type_name="gh_string" type_code="10">Canopy</item>
                         <item name="NickName" type_name="gh_string" type_code="10">Canopy</item>
@@ -2531,13 +2592,13 @@ Version 1.25.0.827</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1943</Y>
+                              <Y>1933</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1953</Y>
+                              <Y>1943</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2562,13 +2623,13 @@ GPU</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1963</Y>
+                              <Y>1953</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1973</Y>
+                              <Y>1963</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2615,13 +2676,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1282</X>
-                              <Y>1983</Y>
+                              <Y>1973</Y>
                               <W>102</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1334.5</X>
-                              <Y>1993</Y>
+                              <Y>1983</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2648,6 +2709,59 @@ Winter solstice (21 Dec)</item>
                         </chunk>
                       </chunks>
                     </chunk>
+                    <chunk name="param_input" index="13">
+                      <items count="9">
+                        <item name="Description" type_name="gh_string" type_code="10">Sun + isotropic sky (default): every sun sample traced, the sky an isotropic dome scaled by Sky View. Cumulative sky: the period's Perez all-weather sky and sun binned onto a Tregenza (145) or Reinhart (577, 2305) dome — Radiance's gendaymtx, Ladybug's incident-radiation sky — and ONE ray per patch, the sky's obstruction traced. A year takes 145 rays a point against ~4,400 hourly suns; the price is that each hour's sun is spread over the four nearest patches, so a shadow edge blurs by about a patch (12°, 6°, 3°). Timestep and Sky View are not used by a cumulative sky.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">f8c47175-5f50-4c9c-b06f-34f2aa9b63c2</item>
+                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                        <item name="Name" type_name="gh_string" type_code="10">Sky</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Sky</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="Options" type_name="gh_string" type_code="10">Sun + isotropic sky
+Cumulative sky (145)
+Cumulative sky (577)
+Cumulative sky (2305)</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_string" type_code="10">Sun + isotropic sky</item>
+                      </items>
+                      <chunks count="2">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>1282</X>
+                              <Y>1993</Y>
+                              <W>102</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>1334.5</X>
+                              <Y>2003</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                        <chunk name="PersistentData">
+                          <items count="1">
+                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Branch" index="0">
+                              <items count="2">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Item" index="0">
+                                  <items count="2">
+                                    <item name="null_string" type_name="gh_bool" type_code="1">false</item>
+                                    <item name="string" type_name="gh_string" type_code="10">Sun + isotropic sky</item>
+                                  </items>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
                     <chunk name="param_output" index="0">
                       <items count="7">
                         <item name="Access" type_name="gh_int32" type_code="3">1</item>
@@ -2663,13 +2777,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1432</X>
-                              <Y>1743</Y>
+                              <Y>1733</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>46</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1764.6666</Y>
+                              <Y>1756.3334</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2690,13 +2804,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1432</X>
-                              <Y>1786</Y>
+                              <Y>1779</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1808</Y>
+                              <Y>1803</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2717,13 +2831,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1432</X>
-                              <Y>1829</Y>
+                              <Y>1826</Y>
                               <W>55</W>
-                              <H>44</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1851.3333</Y>
+                              <Y>1849.6667</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2746,11 +2860,11 @@ Winter solstice (21 Dec)</item>
                               <X>1432</X>
                               <Y>1873</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>46</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1894.6666</Y>
+                              <Y>1896.3334</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2771,13 +2885,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1432</X>
-                              <Y>1916</Y>
+                              <Y>1919</Y>
                               <W>55</W>
-                              <H>43</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1938</Y>
+                              <Y>1943</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2797,13 +2911,13 @@ Winter solstice (21 Dec)</item>
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1432</X>
-                              <Y>1959</Y>
+                              <Y>1966</Y>
                               <W>55</W>
-                              <H>44</H>
+                              <H>47</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                               <X>1459.5</X>
-                              <Y>1981.3333</Y>
+                              <Y>1989.6667</Y>
                             </item>
                           </items>
                         </chunk>
@@ -2852,7 +2966,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">d39977db-3365-40bf-adac-c1b1bf7bbfc6</item>
                     <item name="Name" type_name="gh_string" type_code="10">Sky Exposure</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Sky Exposure</item>
@@ -2976,7 +3092,7 @@ Version 1.25.0.827</item>
                     </chunk>
                     <chunk name="param_input" index="3">
                       <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree when its natives load, else the OpenCL GPU when a device answers, else the managed BVH. GPU: the OpenCL GPU (pays off on many positions); a fallback to Auto is reported, never silent.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree for smaller grids (&lt; 4,000 positions) and the OpenCL GPU for larger grids (4,000+ positions), falling back to Embree / managed BVH when unavailable. GPU: force the OpenCL GPU; a fallback to Auto is reported, never silent.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">810a9b6c-5bcc-4e02-a5bc-e9b64e7a3c66</item>
                         <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
                         <item name="Name" type_name="gh_string" type_code="10">Engine</item>
@@ -3113,7 +3229,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="FlexLegend.DrawField" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegend.LabelIsolines" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegendInputLayoutVersion" type_name="gh_int32" type_code="3">5</item>
@@ -4466,7 +4584,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="FlexLegend.DrawField" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegend.LabelIsolines" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegendInputLayoutVersion" type_name="gh_int32" type_code="3">5</item>
@@ -5988,7 +6108,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">ab072ac3-ea12-4052-a003-048815626a97</item>
                     <item name="Name" type_name="gh_string" type_code="10">Site Picker</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Site Picker</item>
@@ -6123,7 +6245,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="FetchLayerBuildings" type_name="gh_bool" type_code="1">true</item>
                     <item name="FetchLayerLandCover" type_name="gh_bool" type_code="1">true</item>
                     <item name="FetchLayerTerrain" type_name="gh_bool" type_code="1">true</item>

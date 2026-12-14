@@ -98,22 +98,22 @@
             </chunk>
             <chunk name="Library" index="3">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10"></item>
                 <item name="Id" type_name="gh_guid" type_code="9">82b21a65-da8f-433c-93fb-f9814609e1d6</item>
                 <item name="Name" type_name="gh_string" type_code="10">Outdoor</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="4">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.25.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Eddy3D Authors</item>
                 <item name="Id" type_name="gh_guid" type_code="9">a3f7d2c4-9b18-4e56-8a2f-1d6c0b9e4f30</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D-Radiance</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.25.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
               </items>
             </chunk>
           </chunks>
@@ -448,7 +448,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">1e93f930-119c-4ea3-b57d-c806ce9f5d61</item>
                     <item name="Name" type_name="gh_string" type_code="10">Sky Exposure</item>
@@ -573,7 +575,7 @@ Version 1.25.0.827</item>
                     </chunk>
                     <chunk name="param_input" index="3">
                       <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree when its natives load, else the OpenCL GPU when a device answers, else the managed BVH. GPU: the OpenCL GPU (pays off on many positions); a fallback to Auto is reported, never silent.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Who traces the sky rays. Auto: Embree for smaller grids (&lt; 4,000 positions) and the OpenCL GPU for larger grids (4,000+ positions), falling back to Embree / managed BVH when unavailable. GPU: force the OpenCL GPU; a fallback to Auto is reported, never silent.</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">2088522c-888f-47e0-a3a5-73b21a2cace4</item>
                         <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
                         <item name="Name" type_name="gh_string" type_code="10">Engine</item>
@@ -786,7 +788,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">b2144c3c-ed3d-4f0d-b68e-07f703d01dcf</item>
                     <item name="Name" type_name="gh_string" type_code="10">SurfaceTemp Material</item>
@@ -1085,7 +1089,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">4f1b815c-9c35-4db2-b888-159cf5027212</item>
                     <item name="Name" type_name="gh_string" type_code="10">Deconstruct SurfaceTemp</item>
@@ -1489,7 +1495,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">1b5cd9bd-d6fa-4b67-a91f-1112ed1e03d7</item>
                     <item name="Name" type_name="gh_string" type_code="10">SurfaceTemp</item>
@@ -1912,7 +1920,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">3f1df132-65c1-4c07-b038-0b0455c05d16</item>
                     <item name="Name" type_name="gh_string" type_code="10">SurfaceTemp</item>
@@ -2538,7 +2548,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">9ee1bde0-5238-4ede-94ff-1bcf6be8a9f7</item>
                     <item name="Name" type_name="gh_string" type_code="10">Download Weather</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Weather</item>
@@ -3006,7 +3018,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">352ab019-cf7d-499f-8985-bdcd9c87513d</item>
                     <item name="Name" type_name="gh_string" type_code="10">Deconstruct SurfaceTemp</item>
@@ -3460,7 +3474,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">6b45b0de-267c-4c52-86c5-aaeace4f38dd</item>
                     <item name="Name" type_name="gh_string" type_code="10">SurfaceTemp Material</item>
@@ -3682,7 +3698,7 @@ irrigated_turf_ground</item>
               </items>
               <chunks count="1">
                 <chunk name="Container">
-                  <items count="5">
+                  <items count="6">
                     <item name="Description" type_name="gh_string" type_code="10">Visualize a probed scalar field — CO2, temperature, age of air, Cp, pressure — as a colored point cloud, a heatmap mesh, or a translucent volumetric cloud. Feed the Probe component's points and one value per point. For velocity, use the Vector Field Viewer.
 
 Version 1.19.0.827
@@ -3731,11 +3747,14 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">093b7a4e-1b13-4243-8332-45249b392b14</item>
                     <item name="Name" type_name="gh_string" type_code="10">Scalar Field Viewer</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Scalar Field Viewer</item>
                     <item name="ScalarFieldViewerInputLayoutVersion" type_name="gh_int32" type_code="3">2</item>
+                    <item name="ScalarFieldViewerVertexColours" type_name="gh_bool" type_code="1">true</item>
                   </items>
                   <chunks count="14">
                     <chunk name="Attributes">
@@ -4546,7 +4565,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="FlexLegend.DrawField" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegend.LabelIsolines" type_name="gh_bool" type_code="1">true</item>
                     <item name="FlexLegendInputLayoutVersion" type_name="gh_int32" type_code="3">5</item>
@@ -5855,7 +5876,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">09b6c291-78be-409c-98ad-0731c3df00da</item>
                     <item name="Name" type_name="gh_string" type_code="10">Site Picker</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Site Picker</item>
@@ -6015,7 +6038,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">2eea328a-b23c-46dc-83d1-b6f416824127</item>
                     <item name="LidarSiteInputLayoutVersion" type_name="gh_int32" type_code="3">4</item>
                     <item name="LidarSiteOutputLayoutVersion" type_name="gh_int32" type_code="3">2</item>
@@ -6141,7 +6166,7 @@ Version 1.25.0.827</item>
                     </chunk>
                     <chunk name="param_input" index="3">
                       <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Edge of the square the point cloud — the terrain — and the Domain cover [m]: make it cover the whole CFD domain floor. At least Size. Optional; 0 or unset = 2 x Size.</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Edge of the square the point cloud — the terrain — and the Domain cover [m]: make it cover the whole CFD domain floor. At least Size. Optional; default 250 m (0 = 2 x Size).</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">3b0451b2-b8ee-4571-8075-f99359809bc2</item>
                         <item name="Name" type_name="gh_string" type_code="10">Terrain Size</item>
                         <item name="NickName" type_name="gh_string" type_code="10">Terrain Size</item>
@@ -6953,7 +6978,9 @@ Version 1.23.0.827
 
 Version 1.24.0.827
 
-Version 1.25.0.827</item>
+Version 1.25.0.827
+
+Version 1.27.0.827</item>
                     <item name="GroundPhoto" type_name="gh_bool" type_code="1">true</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">1afa100b-caff-4c28-97f7-a2f2303febfa</item>
