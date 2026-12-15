@@ -127,6 +127,14 @@
     "Needs": "Nothing to install. Runtime: minutes.",
     "Edit": "Toggle Run All to execute; adjust site coordinates, Bryant Park Boundary, Analysis Period hours, Comfort Autonomy Band and Threshold."
   },
+  "Decoupled_UTCI.ghx": {
+    "Purpose": "Annual mean radiant temperature at ground and building sensors, on the fast path.",
+    "Fidelity": "Screening - surfaces at air temperature; no Radiance or EnergyPlus.",
+    "Method": "MRT Surface tags ground and 22 context Breps; MRT Sensors on 2 m grids; MRT View Factors and MRT Solve with Atlanta weather.",
+    "Result": "A coloured MRT mesh, Text Tag values, and one sensor's sky dome in Fisheye View.",
+    "Needs": "Nothing to install; runs inside Rhino. Runtime: minutes.",
+    "Edit": "Ground and context Breps, weather station; press the two Buttons to run."
+  },
   "MRT_Mixed.ghx": {
     "Purpose": "Annual mean radiant temperature at ground and building sensors, on the fast path.",
     "Fidelity": "Screening - surfaces at air temperature; no Radiance or EnergyPlus.",
@@ -296,6 +304,14 @@
     "Edit": "ABL speed and z0, domain, mesh settings, rake positions."
   },
   "BoxDomain.ghx": {
+    "Purpose": "Wind around buildings and dense tree canopy in a rectangular domain.",
+    "Fidelity": "Engineering - steady RANS (realizable k-epsilon, SIMPLE), not validated for this site.",
+    "Method": "Atmospheric Boundary Layer inflow; Outdoor Case with Box Domain, Mesh Settings and Run Settings on 12 CPUs, Containerized engine.",
+    "Result": "U at probe points as arrows with Flex Legend, Streamlines, a CSV for viz.eddy3d.com, and residual and meshing monitors.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: about an hour.",
+    "Edit": "Buildings, trees and probe points."
+  },
+  "BoxDomain_Austria.ghx": {
     "Purpose": "Wind around buildings and dense tree canopy in a rectangular domain.",
     "Fidelity": "Engineering - steady RANS (realizable k-epsilon, SIMPLE), not validated for this site.",
     "Method": "Atmospheric Boundary Layer inflow; Outdoor Case with Box Domain, Mesh Settings and Run Settings on 12 CPUs, Containerized engine.",
