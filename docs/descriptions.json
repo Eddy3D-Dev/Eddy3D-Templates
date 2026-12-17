@@ -119,14 +119,6 @@
     "Needs": "Eddy3D Setup > Fully-coupled multi-region CFD / HAM / RAD / VEG (urbanMicroclimateFoam) on BlueCFD only; the container image lacks simpleWater. Runtime: hours.",
     "Edit": "Water outline and depth, buildings, vegetation, date and hour."
   },
-  "ComfortAutonomy_BryantPark.ghx": {
-    "Purpose": "Daytime outdoor thermal comfort autonomy across Bryant Park, NYC, combining USGS LiDAR, the ONNX wind CFD surrogate and MRT radiation.",
-    "Fidelity": "Screening - ONNX wind surrogate (Yel 2.0) and view-factor MRT on LoD 2.2 LiDAR buildings. Cite: Nazarian et al. (2019), Kastner et al. (2026).",
-    "Method": "One Run All toggle drives LiDAR Site, City Surface, ML Model, 16-direction Wind Predictor (VAF), MRT Scene, MRT Solve and UTCI into Comfort Autonomy.",
-    "Result": "Spatial, continuous and per-probe Comfort Autonomy (OTCA), Weighted Autonomy and Thermal Stress mapped on Thermal Comfort Legend.",
-    "Needs": "Nothing to install. Runtime: minutes.",
-    "Edit": "Toggle Run All to execute; adjust site coordinates, Bryant Park Boundary, Analysis Period hours, Comfort Autonomy Band and Threshold."
-  },
   "Decoupled_UTCI.ghx": {
     "Purpose": "Annual mean radiant temperature at ground and building sensors, on the fast path.",
     "Fidelity": "Screening - surfaces at air temperature; no Radiance or EnergyPlus.",
