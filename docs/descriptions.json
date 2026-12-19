@@ -183,6 +183,22 @@
     "Needs": "Eddy3D Setup > Fully-coupled multi-region CFD / HAM / RAD / VEG (urbanMicroclimateFoam), on BlueCFD, WSL or container. Runtime: hours.",
     "Edit": "Embedded building, tree and terrain meshes; weather file and Calendar hour."
   },
+  "Noise_Compliance_and_Mitigation.ghx": {
+    "Purpose": "Screen road, rail and mechanical noise with barriers, foliage and lateral diffraction against WHO facade limits.",
+    "Fidelity": "Validated - CNOSSOS-EU propagation and WHO 2018 exposure screening; plant levels are indicative. Cite: Directive 2015/996; Bocher 2019.",
+    "Method": "Fetches OSM roads, rail, land cover and weather; solves barriers, tree canopies, facade reflections and lateral diffraction.",
+    "Result": "Delaunay END noise map, WHO building exposure summary, quiet-facade flags and IReportContributor Noise Report.",
+    "Needs": "Nothing to install; runs inside Rhino. Runtime: seconds to minutes.",
+    "Edit": "Move Site Picker, draw optional barriers or rooftop plant emitters, and toggle Fetch then Run."
+  },
+  "Traffic_WhatIf_Scenarios.ghx": {
+    "Purpose": "Test road surface, speed, traffic volume, fleet EV share and hourly profile changes instantaneously.",
+    "Fidelity": "Validated - exact linear rescaling of precomputed CNOSSOS-EU homogeneous and favourable transfer matrices. Cite: Directive 2015/996; Bocher 2019.",
+    "Method": "Solves baseline propagation once with Road Source modifiers, then re-evaluates scenarios via Noise What If.",
+    "Result": "Updated Lden, Lnight and Leq24h maps, mean delta dB and side-by-side WHO building exposure counts.",
+    "Needs": "Nothing to install; runs inside Rhino. Runtime: seconds.",
+    "Edit": "Tune Flow Scale, Speed, EV Share or Surface and move What-If sliders interactively without re-running Noise Run."
+  },
   "Share.ghx": {
     "Purpose": "Send a result to someone without Rhino: sun hours on a city site as a viewer file anyone opens in a browser.",
     "Fidelity": "Screening - ray-cast sun hours for the weather file's hours, not a Radiance simulation.",
@@ -230,6 +246,22 @@
     "Result": "Sun Hours and Fraction per point, coloured by Flex Legend on the mesh.",
     "Needs": "Nothing to install. Runtime: minutes.",
     "Edit": "Site, size, weather and the period; Canopy layers make trees attenuate the beam."
+  },
+  "Green_Infrastructure_Runoff.ghx": {
+    "Purpose": "Compare peak ponding and runoff volume between a sealed asphalt baseline and green infrastructure.",
+    "Fidelity": "Engineering - shallow-water overland flow with DIN runoff coefficients, SCS Curve Numbers and Green-Ampt infiltration.",
+    "Method": "Evaluates Terrain Diagram slope, then solves identical Full storm runs for baseline asphalt versus permeable paving, bioswales and green roofs.",
+    "Result": "Side-by-side Water Balance runoff and infiltration volumes, Ponding Report totals, flood flowlines and depth legend.",
+    "Needs": "Nothing to install; runs inside Rhino. Runtime: seconds to minutes.",
+    "Edit": "Wire closed plaza or bioswale curves into Green Infrastructure Runoff Zones and toggle Run."
+  },
+  "Infiltration_and_DryOut.ghx": {
+    "Purpose": "Identify where stormwater ponds on site and how many hours it takes to infiltrate or evaporate.",
+    "Fidelity": "Engineering - shallow-water Green-Ampt infiltration and Penman evaporation without pipe networks. Cite: Green & Ampt (1911); Penman (1948).",
+    "Method": "Fetches USDA/SoilGrids soil and EPW climate, runs 2D shallow water with Green-Ampt losses and tracks Time to dry.",
+    "Result": "Maps of dry-out hours, peak ponding depth, Ponding Report CSV, Water Balance hydrographs and point Probe dry-out times.",
+    "Needs": "Nothing to install; runs inside Rhino. Runtime: seconds to minutes.",
+    "Edit": "Pick site coordinates, adjust Simulation Length past storm end, and set Probe points at doors or courtyards."
   },
   "Stormwater.ghx": {
     "Purpose": "Where water can pond on a graded site, and which way it runs.",
