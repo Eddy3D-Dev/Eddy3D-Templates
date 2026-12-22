@@ -18,7 +18,7 @@
   --shadow:0 1px 2px rgba(16,24,40,.05);
   --shadow-lg:0 4px 12px rgba(16,24,40,.08);
   --c-wind:#0f7fbf; --c-sun:#d9930d; --c-microclimate:#e8734a; --c-building:#c0396b; --c-air:#2a9d6f;
-  --c-noise:#7c5cd6; --c-water:#2a62d6; --c-climate:#5f7d2e; --c-site:#6b7480; --c-share:#8a6a2e;
+  --c-noise:#7c5cd6; --c-water:#2a62d6; --c-climate:#5f7d2e; --c-site:#6b7480; --c-share:#8a6a2e; --c-validation:#a8436b;
   --radius:12px;
 }
 html[data-theme="dark"]{
@@ -389,6 +389,8 @@ const CATS={
     desc:"Ponding and runoff on a graded site."},
   "Climate":{label:"Climate",color:"var(--c-climate)",
     desc:"Weather data views, future-climate morphing and regional weather simulation."},
+  "Validation":{label:"Validation",color:"var(--c-validation)",
+    desc:"Wind-tunnel benchmarks rebuilt as templates: run the case, then score it against the measurements on the canvas."},
   "Site":{label:"Site",color:"var(--c-site)",
     desc:"Site context and visibility."},
   "Sharing":{label:"Sharing",color:"var(--c-share)",
@@ -515,27 +517,31 @@ function compareBranches(a,b){
 }
 
 async function loadBranches(){
-  /* The branch list is the one GitHub API call left on a load (60 an hour per IP,
-     unauthenticated). If it fails the gallery still opens, on the default branch
+  /* The two GitHub API calls left on a load (60 an hour per IP, unauthenticated).
+     If the branch list fails the gallery still opens, on the default branch
      ("HEAD"; raw.githubusercontent.com has no such limit), without a version picker. */
-  const list=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/branches?per_page=100`)
+  const api=p=>fetch(`https://api.github.com/repos/${OWNER}/${REPO}/${p}`)
     .then(r=>r.ok?r.json():[]).catch(()=>[]);
+  const [list,deployed]=await Promise.all([
+    api("branches?per_page=100"),api("deployments?environment=github-pages&per_page=1")]);
   let names=list.map(b=>b.name).filter(isVersion).sort(compareBranches);
   if(!names.length){
     branch=new URLSearchParams(location.search).get("branch")||"HEAD";
     return;
   }
-  /* The site always opens on the highest version branch. GitHub's own default
-     branch is deliberately NOT used: it only advances on a stable release, so
-     it lags every beta (names is sorted newest first). Only an explicit
+  /* The site opens on the last released version, beta or stable: the branch this
+     page is deployed from, which each release moves. The highest branch is not it,
+     because the next version's branch exists before its release. GitHub's default
+     branch is not it either, because it only advances on a stable. Only an explicit
      ?branch= link - a shared template, or the Select Template component -
      overrides it; a remembered picker choice must not pin visitors to an old
      version, so none is stored. */
-  const latest=names[0];
+  const released=deployed[0]?.ref;
+  const latest=names.includes(released)?released:names[0];
   const wanted=new URLSearchParams(location.search).get("branch");
   branch=names.includes(wanted)?wanted:latest;
   $("#branch").innerHTML=names.map(n=>
-    `<option value="${n}"${n===branch?" selected":""}>${n}${n===latest?" (latest)":""}</option>`).join("");
+    `<option value="${n}"${n===branch?" selected":""}>${n}${n===latest?" (latest)":compareBranches(n,latest)<0?" (unreleased)":""}</option>`).join("");
   $("#branchWrap").classList.remove("hidden");
 }
 
