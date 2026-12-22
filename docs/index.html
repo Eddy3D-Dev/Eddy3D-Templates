@@ -18,7 +18,7 @@
   --shadow:0 1px 2px rgba(16,24,40,.05);
   --shadow-lg:0 4px 12px rgba(16,24,40,.08);
   --c-wind:#0f7fbf; --c-sun:#d9930d; --c-microclimate:#e8734a; --c-building:#c0396b; --c-air:#2a9d6f;
-  --c-noise:#7c5cd6; --c-water:#2a62d6; --c-climate:#5f7d2e; --c-site:#6b7480; --c-share:#8a6a2e;
+  --c-noise:#7c5cd6; --c-water:#2a62d6; --c-climate:#5f7d2e; --c-site:#6b7480; --c-share:#8a6a2e; --c-validation:#a8436b;
   --radius:12px;
 }
 html[data-theme="dark"]{
@@ -389,6 +389,8 @@ const CATS={
     desc:"Ponding and runoff on a graded site."},
   "Climate":{label:"Climate",color:"var(--c-climate)",
     desc:"Weather data views, future-climate morphing and regional weather simulation."},
+  "Validation":{label:"Validation",color:"var(--c-validation)",
+    desc:"Wind-tunnel benchmarks rebuilt as templates: run the case, then score it against the measurements on the canvas."},
   "Site":{label:"Site",color:"var(--c-site)",
     desc:"Site context and visibility."},
   "Sharing":{label:"Sharing",color:"var(--c-share)",

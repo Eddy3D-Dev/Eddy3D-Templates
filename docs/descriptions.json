@@ -170,10 +170,10 @@
   "PALM-4U.ghx": {
     "Purpose": "Pedestrian-level PET maps from a PALM-4U large-eddy simulation of a small site.",
     "Fidelity": "Experimental - skeleton workflow for the PALM-4U plugin.",
-    "Method": "PALM Domain (64 x 64 x 48 cells, 2 m), buildings, trees, terrain and OSM land cover feed PALM Case; 2 h, 3 m/s westerly.",
-    "Result": "Time-averaged bio_pet field from PALM Results; PALM Progress follows the container run.",
+    "Method": "Site Context (buildings, trees, terrain, WorldCover land cover), PALM Domain (50 x 50 cells, 5 m) and OSM PALM Land Cover feed PALM Case; 2 h, 3 m/s westerly.",
+    "Result": "Time-averaged bio_pet field from PALM Results (select timestamps from Time); PALM Progress follows the container run.",
     "Needs": "Eddy3D Setup > Urban microclimate / LES / RANS (PALM-4U). Runtime: hours.",
-    "Edit": "Domain size and resolution, STL buildings and trees, terrain, wind, simulated time; toggle Fetch for land cover."
+    "Edit": "Site Picker location, Site Context radii, PALM Domain size and resolution, PALM Surface overrides, wind, simulated time."
   },
   "UMF_UTCI.ghx": {
     "Purpose": "UTCI at 1.8 m for one hour in Istanbul from a fully coupled microclimate simulation.",
@@ -246,6 +246,174 @@
     "Result": "Sun Hours and Fraction per point, coloured by Flex Legend on the mesh.",
     "Needs": "Nothing to install. Runtime: minutes.",
     "Edit": "Site, size, weather and the period; Canopy layers make trees attenuate the beam."
+  },
+  "A_Building_1-1-2.ghx": {
+    "Purpose": "Check OpenFOAM wind around one 1:1:2 building against AIJ wind-tunnel Case A.",
+    "Fidelity": "Validated - Solved from this template: U R 0.93, FAC2 0.76; the wake is too long. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS (realizable k-epsilon) in a box domain with the tunnel's fitted log-law inflow; velocity and turbulence probed at 186 points.",
+    "Result": "Simulated against measured U, V, W and k: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: minutes to about an hour.",
+    "Edit": "Nothing for the comparison itself; Cell Size and the mesh levels for a grid study, or the turbulence model."
+  },
+  "A_Building_1-1-2_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind around one 1:1:2 building against AIJ wind-tunnel Case A.",
+    "Fidelity": "Experimental - Eddy3D's test run gave U R 0.79, FAC2 0.48; the wake is far too long. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 1.6 m grid, 186 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "B_Building_1-4-4.ghx": {
+    "Purpose": "Check OpenFOAM wind around one wide 1:4:4 slab against AIJ wind-tunnel Case B.",
+    "Fidelity": "Validated - Eddy3D's test run gave U R 0.96, FAC2 0.70; the wake is too long. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS (realizable k-epsilon) in a box domain with the tunnel's fitted log-law inflow; velocity and turbulence probed at 224 points.",
+    "Result": "Simulated against measured U, V, W and k: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: minutes to about an hour.",
+    "Edit": "Nothing for the comparison itself; Cell Size and the mesh levels for a grid study, or the turbulence model."
+  },
+  "B_Building_1-4-4_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind around one wide 1:4:4 slab against AIJ wind-tunnel Case B.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.79, FAC2 0.38. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 1.6 m grid, 224 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "C_Block_Array.ghx": {
+    "Purpose": "Check pedestrian wind inside a 3x3 block array against AIJ wind-tunnel Case C.",
+    "Fidelity": "Validated - Eddy3D's nine test runs gave R 0.80 to 0.91, FAC2 0.85 to 0.98. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS in a cylinder domain; the Case list picks centre-block height (0D, 1D, 2D) and wind direction (0, 22.5, 45).",
+    "Result": "Simulated against measured thermistor speed: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: about an hour to hours.",
+    "Edit": "Nothing for the comparison itself; the Case list, or the mesh levels."
+  },
+  "D_City_Blocks_Tower.ghx": {
+    "Purpose": "Check pedestrian wind around a tower among city blocks against AIJ wind-tunnel Case D.",
+    "Fidelity": "Validated - Eddy3D's test runs gave R 0.80 to 0.85, FAC2 0.73 to 0.92. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS in a cylinder domain, three directions in the Case list; expect about 3.3 million cells.",
+    "Result": "Simulated against measured speed, U, V, W and k: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; the Case list, or the mesh levels."
+  },
+  "E_Niigata.ghx": {
+    "Purpose": "Check pedestrian wind in a Niigata district, before and after a new tower, against AIJ Case E.",
+    "Fidelity": "Validated - Eddy3D ran southwest wind only, on 1 million cells: R 0.69 and 0.85, FAC2 0.95 and 0.89. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS with the tunnel's measured inflow; 16 directions, before and after. Expect about 0.4 million cells.",
+    "Result": "Simulated against measured thermistor speed: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; the Case list (state and wind direction), or the mesh levels."
+  },
+  "F_Shinjuku.ghx": {
+    "Purpose": "Check pedestrian wind in the Shinjuku high-rise district against AIJ wind-tunnel Case F.",
+    "Fidelity": "Experimental - Eddy3D ran north-northwest wind only: R 0.91, FAC2 0.97. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS with the tunnel's measured inflow, 12 directions. Expect about 2.4 million cells.",
+    "Result": "Simulated against measured thermistor speed: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; the Case list (wind direction), or the mesh levels."
+  },
+  "G_Tree_Belt.ghx": {
+    "Purpose": "Check the wind shelter behind a pine windbreak against AIJ wind-tunnel Case G.",
+    "Fidelity": "Experimental - Crown drag is assumed, not measured. Eddy3D's conifer test run gave R 0.49, FAC2 1.00. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS in a box domain; the 74 m belt is a porous crown that only adds drag. Probed at 28 points behind it.",
+    "Result": "Simulated against measured mean speed and k: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: minutes.",
+    "Edit": "Nothing for the comparison itself; the tree type, which sets the drag."
+  },
+  "G_Tree_Belt_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind behind a pine windbreak against AIJ wind-tunnel Case G.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run got the mean shelter but not its pattern: R -0.08, FAC2 0.96. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 0.4 m grid; log law fitted to the tunnel profile; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean speed: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "H_Plume_Building.ghx": {
+    "Purpose": "Check a gas plume behind a 1:1:2 building against AIJ wind-tunnel Case H.",
+    "Fidelity": "Validated - Eddy3D's test run gave U R 0.90, FAC2 0.61; peak concentration came out about 4 times high. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS plus a passive tracer released from the floor behind the building, turbulent Schmidt number 0.7.",
+    "Result": "Simulated against measured U, V, W, k and concentration: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: about an hour.",
+    "Edit": "Nothing for the comparison itself; the Schmidt number on the source, or the mesh levels."
+  },
+  "H_Plume_Building_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind around the 1:1:2 building of AIJ wind-tunnel Case H, velocity only, no plume.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.79, FAC2 0.48. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 1 m grid, 826 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "I_Plume_Cube.ghx": {
+    "Purpose": "Check a gas plume from the roof of a cube against AIJ wind-tunnel Case I.",
+    "Fidelity": "Validated - Eddy3D's test run gave U R 1.00, FAC2 0.88; concentration R 0.95, FAC2 0.48. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS plus a passive tracer released at the roof centre, turbulent Schmidt number 0.7.",
+    "Result": "Simulated against measured U, V, W, k and concentration: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: about an hour.",
+    "Edit": "Nothing for the comparison itself; the Schmidt number on the source, or the mesh levels."
+  },
+  "I_Plume_Cube_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind around the cube of AIJ wind-tunnel Case I, velocity only, no plume.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.95, FAC2 0.77. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 0.6 m grid, 91 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "J_Heated_Building.ghx": {
+    "Purpose": "Check wind and air temperature around a building on a heated floor against AIJ Case J.",
+    "Fidelity": "Experimental - Eddy3D's test run gave U R 0.92, FAC2 0.73. The gas tracer is left out. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "urbanMicroclimateFoam with buoyancy, scaled up at equal Richardson number; two simulated hours, because the first starts with a cold floor.",
+    "Result": "Simulated against measured U, V, W, k and temperature: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > Fully-coupled multi-region CFD / HAM / RAD / VEG (urbanMicroclimateFoam), on BlueCFD, WSL or container. Runtime: about an hour to hours.",
+    "Edit": "Nothing for the comparison itself; the tunnel conditions table and the domain cell size."
+  },
+  "J_Heated_Building_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind around the building of AIJ Case J, velocity only; the floor heating is not modelled.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.68, FAC2 0.51. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 0.8 m grid, 444 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "K_Plume_Cube_Array.ghx": {
+    "Purpose": "Check a gas plume inside a 9x9 cube array against AIJ wind-tunnel Case K.",
+    "Fidelity": "Experimental - Street wind is too slow: U R 0.96, FAC2 0.59; concentration FAC2 0.39 in Eddy3D's test run. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS plus a passive tracer from the floor; expect about 1 million cells.",
+    "Result": "Simulated against measured U, V, W, k and concentration: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: about an hour to hours.",
+    "Edit": "Nothing for the comparison itself; the Schmidt number on the source, or the inflow speed."
+  },
+  "K_Plume_Cube_Array_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind inside the 9x9 cube array of AIJ wind-tunnel Case K, velocity only, no plume.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.92, FAC2 0.35. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 0.6 m grid, 203 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "L_Heated_Cube_Array.ghx": {
+    "Purpose": "Check wind and air temperature in a 14x9 cube array on a heated floor against AIJ Case L.",
+    "Fidelity": "Experimental - Eddy3D's test run gave U R 0.92, FAC2 0.61. The gas tracer is left out. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "urbanMicroclimateFoam with buoyancy, scaled up at equal Richardson number; two simulated hours, because the first starts with a cold floor.",
+    "Result": "Simulated against measured U, V, W, k and temperature: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > Fully-coupled multi-region CFD / HAM / RAD / VEG (urbanMicroclimateFoam), on BlueCFD, WSL or container. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; the tunnel conditions table and the domain cell size."
+  },
+  "L_Heated_Cube_Array_OpenLB.ghx": {
+    "Purpose": "Check OpenLB wind in the 14x9 cube array of AIJ Case L, velocity only; the floor heating is not modelled.",
+    "Fidelity": "Experimental - Eddy3D's steady-inflow test run gave U R 0.93, FAC2 0.65. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Large-eddy lattice-Boltzmann with synthetic inflow turbulence, 0.6 m grid, 344 points; time-averaged velocity probed.",
+    "Result": "Simulated against measured mean U, V and W: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > LBM CFD (OpenLB); the GPU build needs NVIDIA. Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; Grid Spacing (halving it costs about 16 times the time)."
+  },
+  "M_Campus_Plume.ghx": {
+    "Purpose": "Check a gas plume over the TPU Atsugi campus terrain against AIJ wind-tunnel Case M.",
+    "Fidelity": "Experimental - Concentration is far too low: R 0.20, FAC2 0.13 in Eddy3D's test run. Cite: Kikumoto et al. 2026, doi:10.1002/2475-8876.70083.",
+    "Method": "Steady RANS over terrain plus a passive tracer, three directions; expect about 1 million cells.",
+    "Result": "Simulated against measured concentration, U, V, W and k: scatter plots beside the model, and FAC2, hit rate, FB and R in the Scores panel.",
+    "Needs": "Eddy3D Setup > (U)RANS CFD (OpenFOAM). Runtime: hours.",
+    "Edit": "Nothing for the comparison itself; the Case list, or the Schmidt number on the source."
   },
   "Green_Infrastructure_Runoff.ghx": {
     "Purpose": "Compare peak ponding and runoff volume between a sealed asphalt baseline and green infrastructure.",

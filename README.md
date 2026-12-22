@@ -27,6 +27,7 @@ Top level is what you study; the second level is the engine or indoor/outdoor. N
 - `Building/` `Comfort/` (indoor comfort, stratification) and `Envelope/` (conduction).
 - `AirQuality/` `Indoor/` (ventilation, CO2) and `Outdoor/` (pollutant dispersion).
 - `Noise/`, `Water/` (stormwater), `Climate/` (weather data and generation), `Site/` (context, views).
+- `Validation/` benchmarks scored against measurements on the canvas: `AIJ/` (wind-tunnel Cases A to M; `_OpenLB` marks the lattice-Boltzmann versions).
 - `Internal/` experimental templates, hidden from the gallery. A promoted template moves into its category.
 
 The gallery's categories (`CATS` in `docs/index.html`) are keyed by the top-level folder; add an entry there when adding a category.
