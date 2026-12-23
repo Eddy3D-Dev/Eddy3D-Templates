@@ -162,7 +162,7 @@
   "SurfaceTemps_FFT.ghx": {
     "Purpose": "Outdoor surface temperatures on a city site in seconds, with no thermal mesh and no warm-up.",
     "Fidelity": "Screening - frequency-domain admittance method, not validated for this site. Cite: Beckett, Owens and Acred 2026, IBPSA-USA.",
-    "Method": "Brep Grid Points sample the surfaces, Sky Exposure gives sky view, SurfaceTemp (FFT) solves each point with SurfaceTemp Material layers.",
+    "Method": "Brep Grid Points sample the surfaces, Sky Exposure gives sky view (walls: 0.1 m off the surface), SurfaceTemp (FFT) solves each point with SurfaceTemp Material layers.",
     "Result": "Surface temperature per point, drawn by Scalar Field Viewer with Flex Legend; Deconstruct SurfaceTemp lists the values.",
     "Needs": "Nothing to install. Runtime: minutes.",
     "Edit": "Site, weather location, SurfaceTemp Material build-ups and the grid spacing."
