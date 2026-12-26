@@ -52,7 +52,7 @@
                   <X>60</X>
                   <Y>507</Y>
                 </item>
-                <item name="Zoom" type_name="gh_single" type_code="5">1.0</item>
+                <item name="Zoom" type_name="gh_single" type_code="5">1</item>
               </items>
             </chunk>
             <chunk name="Views">
@@ -89,22 +89,22 @@
             </chunk>
             <chunk name="Library" index="1">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.28.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.28.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10"></item>
                 <item name="Id" type_name="gh_guid" type_code="9">82b21a65-da8f-433c-93fb-f9814609e1d6</item>
                 <item name="Name" type_name="gh_string" type_code="10">Outdoor</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.28.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="2">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">OutdoorPlus, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">OutdoorPlus, Version=1.28.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.28.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Gonzalo Vegas, Marcelo Alvarez, Sina Rahimi, Ilker Karadag, Patrick Kastner</item>
                 <item name="Id" type_name="gh_guid" type_code="9">8638ae22-b7d6-4102-a8d9-ddb877433101</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.28.0.827</item>
               </items>
             </chunk>
           </chunks>
@@ -593,12 +593,14 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">7a27e707-8186-4e8b-bb03-e58da81dfc3d</item>
                     <item name="Name" type_name="gh_string" type_code="10">Download Weather</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Weather</item>
                   </items>
-                  <chunks count="12">
+                  <chunks count="2">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
@@ -613,15 +615,32 @@ Version 1.27.0.827</item>
                         </item>
                       </items>
                     </chunk>
-                    <chunk name="param_input" index="0">
-                      <items count="10">
-                        <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">fbba5cec-80cf-4d94-bb6c-911a1bda82a9</item>
-                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Station</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Station</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="Options" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)
+                    <chunk name="ParameterData">
+                      <items count="13">
+                        <item name="InputCount" type_name="gh_int32" type_code="3">4</item>
+                        <item name="InputId" index="0" type_name="gh_guid" type_code="9">47e6606f-4707-4697-b812-40dbf3b593e4</item>
+                        <item name="InputId" index="1" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="2" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="3" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputCount" type_name="gh_int32" type_code="3">7</item>
+                        <item name="OutputId" index="0" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="1" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="2" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="3" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="4" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="5" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="6" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                      </items>
+                      <chunks count="11">
+                        <chunk name="InputParam" index="0">
+                          <items count="10">
+                            <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">fbba5cec-80cf-4d94-bb6c-911a1bda82a9</item>
+                            <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Station</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Station</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Options" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)
 EnergyPlus (nearest)
 Open-Meteo (ERA5)
 Open-Meteo (IFS 9 km)
@@ -634,287 +653,289 @@ NASA POWER (MERRA-2 + CERES)
 ERA5 via Copernicus CDS
 NSRDB (GOES TMY, PSM v4)
 NSRDB (GOES aggregated, PSM v4)</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">eba66539-2ca1-4c8a-b38e-e5cd94380f61</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Value" type_name="gh_string" type_code="10"></item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>176</X>
-                              <Y>-80</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>198</X>
-                              <Y>-62.5</Y>
-                            </item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">eba66539-2ca1-4c8a-b38e-e5cd94380f61</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Value" type_name="gh_string" type_code="10"></item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>176</X>
+                                  <Y>-80</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>198</X>
+                                  <Y>-62.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="1">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Site latitude in decimal degrees (north positive). With a site, the browser lists the nearest stations first, every row states its distance, and the map shows both. Optional, and only as a pair with Longitude: a lone latitude is not a site. Left empty, the document's Earth Anchor Point is the site when one is set; otherwise the catalog is listed in publisher order.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">2db736f9-2ed1-4ad9-8701-4615df92740f</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>176</X>
-                              <Y>-45</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>198</X>
-                              <Y>-27.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="1">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Site latitude in decimal degrees (north positive). With a site, the browser lists the nearest stations first, every row states its distance, and the map shows both. Optional, and only as a pair with Longitude: a lone latitude is not a site. Left empty, the document's Earth Anchor Point is the site when one is set; otherwise the catalog is listed in publisher order.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">2db736f9-2ed1-4ad9-8701-4615df92740f</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>176</X>
+                                  <Y>-45</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>198</X>
+                                  <Y>-27.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="2">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Site longitude in decimal degrees (east positive). See Latitude.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">28ad9933-00c6-4de3-8966-6524fc46fb85</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>176</X>
-                              <Y>-10</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>198</X>
-                              <Y>7.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="2">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Site longitude in decimal degrees (east positive). See Latitude.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">28ad9933-00c6-4de3-8966-6524fc46fb85</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>176</X>
+                                  <Y>-10</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>198</X>
+                                  <Y>7.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="3">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Extra folders of .epw files to list beside the online catalogs — a studio library, measured AMY years, or a Morph Weather output folder (whose files are labelled with their scenario and horizon). Scanned recursively; each file's own LOCATION header supplies its position.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">73f2a6bc-9d72-4127-b91d-2a08331d2de8</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Folders</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>176</X>
-                              <Y>25</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>198</X>
-                              <Y>42.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="3">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Extra folders of .epw files to list beside the online catalogs — a studio library, measured AMY years, or a Morph Weather output folder (whose files are labelled with their scenario and horizon). Scanned recursively; each file's own LOCATION header supplies its position.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">73f2a6bc-9d72-4127-b91d-2a08331d2de8</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Folders</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>176</X>
+                                  <Y>25</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>198</X>
+                                  <Y>42.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="0">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Path to the downloaded EPW weather file.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">25b21c14-fdd4-42ab-b915-03998dbb611e</item>
-                        <item name="Name" type_name="gh_string" type_code="10">EPW File</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">EPW</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>-80</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>-70</Y>
-                            </item>
+                        <chunk name="OutputParam" index="0">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Path to the downloaded EPW weather file.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">25b21c14-fdd4-42ab-b915-03998dbb611e</item>
+                            <item name="Name" type_name="gh_string" type_code="10">EPW File</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">EPW</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>-80</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>-70</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="1">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Execution log.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">c64bb47d-1f39-4065-985b-89a157d9fbba</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Logs</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">L</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>-60</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>-50</Y>
-                            </item>
+                        <chunk name="OutputParam" index="1">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Execution log.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">c64bb47d-1f39-4065-985b-89a157d9fbba</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Logs</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">L</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>-60</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>-50</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="2">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The catalog entries that matched, nearest the site first. One line per file: name, dataset, source and distance.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">95664832-0223-45d9-a918-82eaed760237</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Stations</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Stn</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>-40</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>-30</Y>
-                            </item>
+                        <chunk name="OutputParam" index="2">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The catalog entries that matched, nearest the site first. One line per file: name, dataset, source and distance.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">95664832-0223-45d9-a918-82eaed760237</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Stations</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Stn</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>-40</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>-30</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="3">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">336fbaf4-bc33-4a58-85e5-5c0b0bb80f54</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Station</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">S</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>-20</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>-10</Y>
-                            </item>
+                        <chunk name="OutputParam" index="3">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">What the chosen file is: station, period, publisher, WMO id, position, elevation, time zone, ASHRAE climate zone and the design conditions its publisher states.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">336fbaf4-bc33-4a58-85e5-5c0b0bb80f54</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Station</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">S</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>-20</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>-10</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="4">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The .stat and .ddy files that came with the EPW, when the publisher ships them — design days and the climate summary. Empty for a file that has none.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">2a356fc2-2edf-4172-b003-8c3e06293f5f</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Extra Files</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">X</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>0</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>10</Y>
-                            </item>
+                        <chunk name="OutputParam" index="4">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The .stat and .ddy files that came with the EPW, when the publisher ships them — design days and the climate summary. Empty for a file that has none.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">2a356fc2-2edf-4172-b003-8c3e06293f5f</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Extra Files</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">X</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>0</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>10</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="5">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE in decimal degrees (north positive): the Latitude/Longitude inputs when BOTH are given, else the document's Earth Anchor Point (which also replaces a half-given pair); empty when neither gives a full site — half a site is not a site. NOT the weather station's position — that is Deconstruct Weather's Latitude, and a station can sit tens of km from the site (an airfield, usually, whose open land cover is the wrong answer). Wire it into Land Cover Roughness's Latitude so land cover and terrain are fetched where the model is. Available as soon as the site is known, before any file is downloaded.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a3df25ca-53af-4653-9efe-a94460376524</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Site Latitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>20</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>30</Y>
-                            </item>
+                        <chunk name="OutputParam" index="5">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE in decimal degrees (north positive): the Latitude/Longitude inputs when BOTH are given, else the document's Earth Anchor Point (which also replaces a half-given pair); empty when neither gives a full site — half a site is not a site. NOT the weather station's position — that is Deconstruct Weather's Latitude, and a station can sit tens of km from the site (an airfield, usually, whose open land cover is the wrong answer). Wire it into Land Cover Roughness's Latitude so land cover and terrain are fetched where the model is. Available as soon as the site is known, before any file is downloaded.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">a3df25ca-53af-4653-9efe-a94460376524</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Site Latitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>20</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>30</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="6">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE in decimal degrees (east positive), from the same source as Site Latitude — never the weather station's. Wire it into Land Cover Roughness's Longitude.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">582b3c17-401b-4f1a-9f80-a004a8b92128</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Site Longitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>508</X>
-                              <Y>40</Y>
-                              <W>32</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>524</X>
-                              <Y>50</Y>
-                            </item>
+                        <chunk name="OutputParam" index="6">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE in decimal degrees (east positive), from the same source as Site Latitude — never the weather station's. Wire it into Land Cover Roughness's Longitude.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">582b3c17-401b-4f1a-9f80-a004a8b92128</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Site Longitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>508</X>
+                                  <Y>40</Y>
+                                  <W>32</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>524</X>
+                                  <Y>50</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
                       </chunks>
                     </chunk>
@@ -944,7 +965,7 @@ NSRDB (GOES aggregated, PSM v4)</item>
                       <items count="5">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>0</X>
-                          <Y>-72.5</Y>
+                          <Y>-73</Y>
                           <W>108</W>
                           <H>20</H>
                         </item>
@@ -1061,7 +1082,9 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">aa894a45-0a44-4151-8896-fa66b316403c</item>
                     <item name="Name" type_name="gh_string" type_code="10">Weather</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Weather</item>

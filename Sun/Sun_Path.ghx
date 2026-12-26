@@ -105,32 +105,32 @@
             </chunk>
             <chunk name="Library" index="3">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Outdoor, Version=1.28.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.28.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10"></item>
                 <item name="Id" type_name="gh_guid" type_code="9">82b21a65-da8f-433c-93fb-f9814609e1d6</item>
                 <item name="Name" type_name="gh_string" type_code="10">Outdoor</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.28.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="4">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">OutdoorPlus, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">OutdoorPlus, Version=1.28.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.28.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Gonzalo Vegas, Marcelo Alvarez, Sina Rahimi, Ilker Karadag, Patrick Kastner</item>
                 <item name="Id" type_name="gh_guid" type_code="9">8638ae22-b7d6-4102-a8d9-ddb877433101</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.28.0.827</item>
               </items>
             </chunk>
             <chunk name="Library" index="5">
               <items count="6">
-                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.27.0.827, Culture=neutral, PublicKeyToken=null</item>
-                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="AssemblyFullName" type_name="gh_string" type_code="10">Radiance, Version=1.28.0.827, Culture=neutral, PublicKeyToken=null</item>
+                <item name="AssemblyVersion" type_name="gh_string" type_code="10">1.28.0.827</item>
                 <item name="Author" type_name="gh_string" type_code="10">Eddy3D Authors</item>
                 <item name="Id" type_name="gh_guid" type_code="9">a3f7d2c4-9b18-4e56-8a2f-1d6c0b9e4f30</item>
                 <item name="Name" type_name="gh_string" type_code="10">Eddy3D-Radiance</item>
-                <item name="Version" type_name="gh_string" type_code="10">1.27.0.827</item>
+                <item name="Version" type_name="gh_string" type_code="10">1.28.0.827</item>
               </items>
             </chunk>
           </chunks>
@@ -752,12 +752,14 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">40b7597f-50f7-4886-8923-e6c99d4472d7</item>
                     <item name="Name" type_name="gh_string" type_code="10">Download Weather</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Download Weather</item>
                   </items>
-                  <chunks count="12">
+                  <chunks count="2">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
@@ -772,15 +774,32 @@ Version 1.27.0.827</item>
                         </item>
                       </items>
                     </chunk>
-                    <chunk name="param_input" index="0">
-                      <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">47615860-adc4-43df-a275-183fffe7b21e</item>
-                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Station</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Station</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Options" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)
+                    <chunk name="ParameterData">
+                      <items count="13">
+                        <item name="InputCount" type_name="gh_int32" type_code="3">4</item>
+                        <item name="InputId" index="0" type_name="gh_guid" type_code="9">47e6606f-4707-4697-b812-40dbf3b593e4</item>
+                        <item name="InputId" index="1" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="2" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="3" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputCount" type_name="gh_int32" type_code="3">7</item>
+                        <item name="OutputId" index="0" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="1" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="2" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="3" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="4" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="5" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="6" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                      </items>
+                      <chunks count="11">
+                        <chunk name="InputParam" index="0">
+                          <items count="9">
+                            <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">47615860-adc4-43df-a275-183fffe7b21e</item>
+                            <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Station</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Station</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Options" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)
 EnergyPlus (nearest)
 Open-Meteo (ERA5)
 Open-Meteo (IFS 9 km)
@@ -793,311 +812,313 @@ NASA POWER (MERRA-2 + CERES)
 ERA5 via Copernicus CDS
 NSRDB (GOES TMY, PSM v4)
 NSRDB (GOES aggregated, PSM v4)</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                        <item name="Value" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>893</X>
-                              <Y>-66</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>915</X>
-                              <Y>-48.5</Y>
-                            </item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="Value" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)</item>
                           </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                          </items>
-                          <chunks count="1">
-                            <chunk name="Branch" index="0">
+                          <chunks count="2">
+                            <chunk name="Attributes">
                               <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>893</X>
+                                  <Y>-66</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>915</X>
+                                  <Y>-48.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
                                 <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                               </items>
                               <chunks count="1">
-                                <chunk name="Item" index="0">
+                                <chunk name="Branch" index="0">
                                   <items count="2">
-                                    <item name="null_string" type_name="gh_bool" type_code="1">false</item>
-                                    <item name="string" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)</item>
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                                   </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="null_string" type_name="gh_bool" type_code="1">false</item>
+                                        <item name="string" type_name="gh_string" type_code="10">OneBuilding (nearest TMYx)</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
                                 </chunk>
                               </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="1">
-                      <items count="8">
-                        <item name="Description" type_name="gh_string" type_code="10">Site latitude in decimal degrees (north positive). With a site, the browser lists the nearest stations first, every row states its distance, and the map shows both. Optional, and only as a pair with Longitude: a lone latitude is not a site. Left empty, the document's Earth Anchor Point is the site when one is set; otherwise the catalog is listed in publisher order.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a5fa5e78-aaa5-4cc1-8167-b768b160fb43</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">8252e5c0-d92d-477e-8340-50f034385c9a</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                        <item name="WireDisplay" type_name="gh_int32" type_code="3">1</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>893</X>
-                              <Y>-31</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>915</X>
-                              <Y>-13.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="1">
+                          <items count="8">
+                            <item name="Description" type_name="gh_string" type_code="10">Site latitude in decimal degrees (north positive). With a site, the browser lists the nearest stations first, every row states its distance, and the map shows both. Optional, and only as a pair with Longitude: a lone latitude is not a site. Left empty, the document's Earth Anchor Point is the site when one is set; otherwise the catalog is listed in publisher order.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">a5fa5e78-aaa5-4cc1-8167-b768b160fb43</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">8252e5c0-d92d-477e-8340-50f034385c9a</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="WireDisplay" type_name="gh_int32" type_code="3">1</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>893</X>
+                                  <Y>-31</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>915</X>
+                                  <Y>-13.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="2">
-                      <items count="8">
-                        <item name="Description" type_name="gh_string" type_code="10">Site longitude in decimal degrees (east positive). See Latitude.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">e3ce51ee-29dd-4876-9b5f-41a288c3102a</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">134139ee-d32e-4b30-b41a-c2ed27afecad</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                        <item name="WireDisplay" type_name="gh_int32" type_code="3">1</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>893</X>
-                              <Y>4</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>915</X>
-                              <Y>21.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="2">
+                          <items count="8">
+                            <item name="Description" type_name="gh_string" type_code="10">Site longitude in decimal degrees (east positive). See Latitude.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">e3ce51ee-29dd-4876-9b5f-41a288c3102a</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">134139ee-d32e-4b30-b41a-c2ed27afecad</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="WireDisplay" type_name="gh_int32" type_code="3">1</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>893</X>
+                                  <Y>4</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>915</X>
+                                  <Y>21.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="3">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Extra folders of .epw files to list beside the online catalogs — a studio library, measured AMY years, or a Morph Weather output folder (whose files are labelled with their scenario and horizon). Scanned recursively; each file's own LOCATION header supplies its position.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">8678b1e4-53e2-4629-9432-abfc028db8fa</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Folders</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>893</X>
-                              <Y>39</Y>
-                              <W>41</W>
-                              <H>35</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>915</X>
-                              <Y>56.5</Y>
-                            </item>
+                        <chunk name="InputParam" index="3">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Extra folders of .epw files to list beside the online catalogs — a studio library, measured AMY years, or a Morph Weather output folder (whose files are labelled with their scenario and horizon). Scanned recursively; each file's own LOCATION header supplies its position.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8678b1e4-53e2-4629-9432-abfc028db8fa</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Folders</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>893</X>
+                                  <Y>39</Y>
+                                  <W>41</W>
+                                  <H>35</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>915</X>
+                                  <Y>56.5</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="0">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Path to the downloaded EPW weather file.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">0fa1e559-23c2-419f-9343-bcace8ad4c2c</item>
-                        <item name="Name" type_name="gh_string" type_code="10">EPW File</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">EPW File</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>-66</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>-56</Y>
-                            </item>
+                        <chunk name="OutputParam" index="0">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Path to the downloaded EPW weather file.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">0fa1e559-23c2-419f-9343-bcace8ad4c2c</item>
+                            <item name="Name" type_name="gh_string" type_code="10">EPW File</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">EPW File</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>-66</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>-56</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="1">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Execution log.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a9b2f867-1b6b-4445-aa57-d344ca9c8350</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Logs</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Logs</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>-46</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>-36</Y>
-                            </item>
+                        <chunk name="OutputParam" index="1">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Execution log.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">a9b2f867-1b6b-4445-aa57-d344ca9c8350</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Logs</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Logs</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>-46</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>-36</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="2">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The catalog entries that matched, nearest the site first. One line per file: name, dataset, source and distance.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">f9410b33-0ce2-416e-acbc-9498cbb24078</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Stations</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Stations</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>-26</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>-16</Y>
-                            </item>
+                        <chunk name="OutputParam" index="2">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The catalog entries that matched, nearest the site first. One line per file: name, dataset, source and distance.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f9410b33-0ce2-416e-acbc-9498cbb24078</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Stations</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Stations</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>-26</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>-16</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="3">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Which climate file to use. Click the widget and choose Weather file (catalog)… to pick from the catalog with a map and a spec sheet; the value stored is the file's own name (e.g. DEU_BE_Berlin-Tempelhof.AP.103840_TMYx.2009-2023). A station name, WMO id, country or dataset year still works as a search — the best match nearest the site wins — and a direct EPW or ZIP URL is downloaded as-is. A full address or place (e.g. the Site Picker's Address) that no file is named after is located on the map and the nearest file taken. Choose Open-Meteo (ERA5) — or type Open-Meteo 2019 — to build a file for the SITE (wire Latitude/Longitude, or set the Earth Anchor Point) from ERA5 reanalysis: one actual year, last year unless one is given, on the 0.25° cell. The same menu builds PVGIS (a typical year), NASA POWER (an actual year, from 2001) and ERA5 via Copernicus CDS (an actual year with measured radiation; it needs your own free CDS token, in the ECMWF_DATASTORES_KEY environment variable or ~/.cdsapirc, and the dataset licence accepted on the CDS website) and NSRDB (GOES TMY, a typical year, or GOES aggregated, an actual year from 1998, both PSM v4 on a 4 km cell over the western hemisphere; a release of Eddy3D ships a shared NLR API key for it, which your own (a free key from developer.nlr.gov, with your name and email) replaces: NSRDB_API_KEY, NSRDB_FULL_NAME and NSRDB_EMAIL, or ~/.nsrdbrc). Credits: weather data by Open-Meteo.com (CC BY 4.0); PVGIS, European Commission Joint Research Centre; NASA Langley POWER Project; Copernicus Climate Change Service (ERA5); National Solar Radiation Database (NLR). Terms: THIRD-PARTY-NOTICES.md.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">81f6cac9-4dce-49fc-a3f2-9742fd720705</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Station</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Station</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>-6</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>4</Y>
-                            </item>
+                        <chunk name="OutputParam" index="3">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">What the chosen file is: station, period, publisher, WMO id, position, elevation, time zone, ASHRAE climate zone and the design conditions its publisher states.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">81f6cac9-4dce-49fc-a3f2-9742fd720705</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Station</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Station</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>-6</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>4</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="4">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The .stat and .ddy files that came with the EPW, when the publisher ships them — design days and the climate summary. Empty for a file that has none.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">aadfe1c9-8385-4e81-9159-ca285af9ac64</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Extra Files</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Extra Files</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>14</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>24</Y>
-                            </item>
+                        <chunk name="OutputParam" index="4">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The .stat and .ddy files that came with the EPW, when the publisher ships them — design days and the climate summary. Empty for a file that has none.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">aadfe1c9-8385-4e81-9159-ca285af9ac64</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Extra Files</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Extra Files</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>14</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>24</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="5">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE in decimal degrees (north positive): the Latitude/Longitude inputs when BOTH are given, else the document's Earth Anchor Point (which also replaces a half-given pair); empty when neither gives a full site — half a site is not a site. NOT the weather station's position — that is Deconstruct Weather's Latitude, and a station can sit tens of km from the site (an airfield, usually, whose open land cover is the wrong answer). Wire it into Land Cover Roughness's Latitude so land cover and terrain are fetched where the model is. Available as soon as the site is known, before any file is downloaded.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">58ccf233-9ee7-40e4-99b3-6d56884eddf4</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Site Latitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Site Latitude</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>34</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>44</Y>
-                            </item>
+                        <chunk name="OutputParam" index="5">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE in decimal degrees (north positive): the Latitude/Longitude inputs when BOTH are given, else the document's Earth Anchor Point (which also replaces a half-given pair); empty when neither gives a full site — half a site is not a site. NOT the weather station's position — that is Deconstruct Weather's Latitude, and a station can sit tens of km from the site (an airfield, usually, whose open land cover is the wrong answer). Wire it into Land Cover Roughness's Latitude so land cover and terrain are fetched where the model is. Available as soon as the site is known, before any file is downloaded.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">58ccf233-9ee7-40e4-99b3-6d56884eddf4</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Site Latitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Site Latitude</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>34</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>44</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="6">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE in decimal degrees (east positive), from the same source as Site Latitude — never the weather station's. Wire it into Land Cover Roughness's Longitude.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a4d2dedd-103c-4123-97d6-36660abee80c</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Site Longitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Site Longitude</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1177</X>
-                              <Y>54</Y>
-                              <W>80</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1217</X>
-                              <Y>64</Y>
-                            </item>
+                        <chunk name="OutputParam" index="6">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE in decimal degrees (east positive), from the same source as Site Latitude — never the weather station's. Wire it into Land Cover Roughness's Longitude.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">a4d2dedd-103c-4123-97d6-36660abee80c</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Site Longitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Site Longitude</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>1177</X>
+                                  <Y>54</Y>
+                                  <W>80</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>1217</X>
+                                  <Y>64</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
                       </chunks>
                     </chunk>
@@ -1142,7 +1163,9 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">2fcb817d-d987-4421-bf71-96da7cbda710</item>
                     <item name="Name" type_name="gh_string" type_code="10">Site Picker</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Site Picker</item>
@@ -1255,7 +1278,7 @@ Version 1.27.0.827</item>
               </items>
               <chunks count="1">
                 <chunk name="Container">
-                  <items count="10">
+                  <items count="11">
                     <item name="ClayLook" type_name="gh_bool" type_code="1">true</item>
                     <item name="Description" type_name="gh_string" type_code="10">One click from a location to the site's context: buildings with heights, bare-earth terrain, tree crowns, land-cover ground zones with their roughness, and the inlet z0 per wind direction — fetched in the background from open data and placed in a local frame centred on the location (Rhino model units). Sources: OpenStreetMap buildings (ODbL; height from the height tag or building:levels x 3 m, else the Fallback Height — never guessed silently: every building's height KIND is in the report), GEDTM30 bare-earth DTM (CC BY 4.0), the Meta/WRI 1 m canopy height map plus OSM street trees (CC BY 4.0 / ODbL), and ESA WorldCover 2021 (CC BY 4.0). Buildings come from GlobalBuildingAtlas LoD1 (TUM, CC BY-NC 4.0 — heights PREDICTED by a model, every one labelled so) or from OpenStreetMap (ODbL — the height tag or building:levels x 3 m, else the Fallback Height), chosen on Building Source. Results are cached on disk, so a reopened document shows its context without a new fetch; pressing Fetch again, or Refresh from the sources on the right-click menu, downloads anew.
 
@@ -1285,7 +1308,9 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="FetchLayerBuildings" type_name="gh_bool" type_code="1">true</item>
                     <item name="FetchLayerLandCover" type_name="gh_bool" type_code="1">false</item>
                     <item name="FetchLayerTerrain" type_name="gh_bool" type_code="1">true</item>
@@ -1293,16 +1318,17 @@ Version 1.27.0.827</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">3ebd094c-d3ba-4355-8e27-56c5aa187a7b</item>
                     <item name="Name" type_name="gh_string" type_code="10">Site Context</item>
                     <item name="NickName" type_name="gh_string" type_code="10">Site Context</item>
-                    <item name="SiteContextInputLayoutVersion" type_name="gh_int32" type_code="3">4</item>
+                    <item name="SiteContextInputLayoutVersion" type_name="gh_int32" type_code="3">5</item>
+                    <item name="SiteContextOutputLayoutVersion" type_name="gh_int32" type_code="3">2</item>
                   </items>
-                  <chunks count="26">
+                  <chunks count="2">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>268</X>
-                          <Y>-152</Y>
+                          <X>319</X>
+                          <Y>-242</Y>
                           <W>281</W>
-                          <H>304</H>
+                          <H>484</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>369</X>
@@ -1310,314 +1336,256 @@ Version 1.27.0.827</item>
                         </item>
                       </items>
                     </chunk>
-                    <chunk name="param_input" index="0">
-                      <items count="7">
-                        <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE, decimal degrees WGS84. Optional: with neither Latitude nor Longitude wired, the document's Earth Anchor Point is used (and its model point and north become the Anchor). Not an EPW header's latitude — that is the weather station.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">e47cfa07-97e4-45a3-b333-8ba53bb9a142</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Latitude</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">8252e5c0-d92d-477e-8340-50f034385c9a</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                    <chunk name="ParameterData">
+                      <items count="36">
+                        <item name="InputCount" type_name="gh_int32" type_code="3">10</item>
+                        <item name="InputId" index="0" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="1" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="2" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="3" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="4" type_name="gh_guid" type_code="9">47e6606f-4707-4697-b812-40dbf3b593e4</item>
+                        <item name="InputId" index="5" type_name="gh_guid" type_code="9">47e6606f-4707-4697-b812-40dbf3b593e4</item>
+                        <item name="InputId" index="6" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="7" type_name="gh_guid" type_code="9">4f8984c4-7c7a-4d69-b0a2-183cbb330d20</item>
+                        <item name="InputId" index="8" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="InputId" index="9" type_name="gh_guid" type_code="9">a5425ffd-c77f-40e4-bf17-1d33c17ef2a0</item>
+                        <item name="OutputCount" type_name="gh_int32" type_code="3">24</item>
+                        <item name="OutputId" index="0" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="1" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="2" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="3" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="4" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="5" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="6" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="7" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="8" type_name="gh_guid" type_code="9">8ec86459-bf01-4409-baee-174d0d2b13d0</item>
+                        <item name="OutputId" index="9" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="10" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="11" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="12" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="13" type_name="gh_guid" type_code="9">1e936df3-0eea-4246-8549-514cb8862b7a</item>
+                        <item name="OutputId" index="14" type_name="gh_guid" type_code="9">fbac3e32-f100-4292-8692-77240a42fd1a</item>
+                        <item name="OutputId" index="15" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="16" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="17" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="18" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="19" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="20" type_name="gh_guid" type_code="9">3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312</item>
+                        <item name="OutputId" index="21" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
+                        <item name="OutputId" index="22" type_name="gh_guid" type_code="9">8ec86459-bf01-4409-baee-174d0d2b13d0</item>
+                        <item name="OutputId" index="23" type_name="gh_guid" type_code="9">3ede854e-c753-40eb-84cb-b48008f14fd4</item>
                       </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>-150</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>-135</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="1">
-                      <items count="7">
-                        <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE, decimal degrees WGS84, east positive. Optional, as Latitude.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">6b9ec617-55e9-43a9-aa83-2e3d7fdaa294</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Longitude</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">134139ee-d32e-4b30-b41a-c2ed27afecad</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>-120</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>-105</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="2">
-                      <items count="7">
-                        <item name="Description" type_name="gh_string" type_code="10">Half-size (m) of the square the buildings, trees and ground zones cover. Buildings straddling the edge are clipped to it. Optional; default 500, at most 3000.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">f04a2937-b25a-4ac6-ab58-0829c2b50342</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Radius</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">f9d685d4-f1e7-46ed-9757-2936f31fdb37</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>-90</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>-75</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                      <chunks count="34">
+                        <chunk name="InputParam" index="0">
+                          <items count="7">
+                            <item name="Description" type_name="gh_string" type_code="10">Latitude of the SITE, decimal degrees WGS84. Optional: with neither Latitude nor Longitude wired, the document's Earth Anchor Point is used (and its model point and north become the Anchor). Not an EPW header's latitude — that is the weather station.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">e47cfa07-97e4-45a3-b333-8ba53bb9a142</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Latitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lat</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">8252e5c0-d92d-477e-8340-50f034385c9a</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
                           </items>
                           <chunks count="1">
-                            <chunk name="Branch" index="0">
+                            <chunk name="Attributes">
                               <items count="2">
-                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>-240</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>-216</Y>
+                                </item>
                               </items>
-                              <chunks count="1">
-                                <chunk name="Item" index="0">
-                                  <items count="1">
-                                    <item name="number" type_name="gh_double" type_code="6">500</item>
-                                  </items>
-                                </chunk>
-                              </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="3">
-                      <items count="7">
-                        <item name="Description" type_name="gh_string" type_code="10">Half-size (m) of the terrain (and of the ground zones on it). Make it cover the whole CFD domain floor; the inlet z0 is read over the 3 km BEYOND it. Optional; 0 or unset = 2 x Radius.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">9c70c8f0-8034-4596-a7f5-f8c72f0cf87d</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Terrain Radius</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Terrain Radius</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">54ad85a7-0850-4599-bcf6-25d70daeab3e</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>-60</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>-45</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                        <chunk name="InputParam" index="1">
+                          <items count="7">
+                            <item name="Description" type_name="gh_string" type_code="10">Longitude of the SITE, decimal degrees WGS84, east positive. Optional, as Latitude.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">6b9ec617-55e9-43a9-aa83-2e3d7fdaa294</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Longitude</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Lon</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">134139ee-d32e-4b30-b41a-c2ed27afecad</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
                           </items>
                           <chunks count="1">
-                            <chunk name="Branch" index="0">
+                            <chunk name="Attributes">
                               <items count="2">
-                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>-192</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>-168</Y>
+                                </item>
                               </items>
-                              <chunks count="1">
-                                <chunk name="Item" index="0">
-                                  <items count="1">
-                                    <item name="number" type_name="gh_double" type_code="6">0</item>
-                                  </items>
-                                </chunk>
-                              </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="4">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Model plane the location maps to (X = east, Y = north). Optional; default the Earth Anchor Point's plane when the site comes from it, else the world XY origin.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">cc2692cd-9f67-4712-a333-ea422190b299</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Anchor</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Anchor</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>-30</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>-15</Y>
-                            </item>
+                        <chunk name="InputParam" index="2">
+                          <items count="7">
+                            <item name="Description" type_name="gh_string" type_code="10">Half-size (m) of the square the buildings, trees and ground zones cover. Buildings straddling the edge are clipped to it. Optional; default 500, at most 3000.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f04a2937-b25a-4ac6-ab58-0829c2b50342</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Radius</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">R</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">f9d685d4-f1e7-46ed-9757-2936f31fdb37</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
                           </items>
-                        </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="5">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Height (m) given to a building whose source states no height or storeys. Such buildings are labelled 'fallback' in the report and on the mesh. 0 = leave them out. Optional; default 9 (three storeys).</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">d117df89-d3a2-4112-a882-893941750477</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Fallback Height</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Fallback Height</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>0</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>15</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                          </items>
-                          <chunks count="1">
-                            <chunk name="Branch" index="0">
+                          <chunks count="2">
+                            <chunk name="Attributes">
                               <items count="2">
-                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>-144</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>-120</Y>
+                                </item>
                               </items>
-                              <chunks count="1">
-                                <chunk name="Item" index="0">
-                                  <items count="1">
-                                    <item name="number" type_name="gh_double" type_code="6">9</item>
-                                  </items>
-                                </chunk>
-                              </chunks>
                             </chunk>
-                          </chunks>
-                        </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="6">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Wind directions (meteorological degrees, wind FROM, clockwise from north) to report the upstream z0 for. Wire the same list into ABL's Wind Directions. Optional; default the eight compass points.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">8751f913-a4f4-4af1-9e4d-87c68a33fe29</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Wind Directions</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Wind Directions</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>30</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>45</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="7">
-                      <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Where the buildings come from. Global Building Atlas: LoD1 footprints worldwide with heights PREDICTED by a model (RMSE 1.5-8.9 m; TUM, CC BY-NC 4.0 — non-commercial use), read straight from the published tiles. OpenStreetMap: mapped footprints with the height tag or building:levels x 3 m, else the Fallback Height (ODbL; via the public Overpass mirrors, which can queue for minutes). Overture Maps: the newest release's building footprints (conflated from OpenStreetMap, Microsoft ML Buildings, Esri Community Maps, Google Open Buildings and others), with the height it states or num_floors x 3 m, else the Fallback Height - many buildings carry neither, so check Height Sources (ODbL-1.0 for the theme; the contributing datasets keep their own terms, Esri and Google CC BY 4.0; credit: (c) OpenStreetMap contributors, Overture Maps Foundation), read straight from the published files. The height KIND of every building is on its mesh and in the report.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">1db48139-bd0c-4437-9349-8c952a2ddae0</item>
-                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Building Source</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Building Source</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Options" type_name="gh_string" type_code="10">Global Building Atlas
-OpenStreetMap
-Overture Maps</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                        <item name="Value" type_name="gh_string" type_code="10">Global Building Atlas</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>60</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>75</Y>
-                            </item>
-                          </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                          </items>
-                          <chunks count="1">
-                            <chunk name="Branch" index="0">
-                              <items count="2">
+                            <chunk name="PersistentData">
+                              <items count="1">
                                 <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                               </items>
                               <chunks count="1">
-                                <chunk name="Item" index="0">
+                                <chunk name="Branch" index="0">
                                   <items count="2">
-                                    <item name="null_string" type_name="gh_bool" type_code="1">false</item>
-                                    <item name="string" type_name="gh_string" type_code="10">Global Building Atlas</item>
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                                   </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="1">
+                                        <item name="number" type_name="gh_double" type_code="6">500</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
                                 </chunk>
                               </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="8">
-                      <items count="9">
-                        <item name="Description" type_name="gh_string" type_code="10">Where the ground comes from. GEDTM30: global bare-earth model, 30 m (CC BY 4.0) - the default. Auto: the regional bare-earth model that covers the site (Canada HRDEM, else USGS 3DEP), else GEDTM30. USGS 3DEP: the 1 m lidar DEM where a project covers the site, else ~10 m, then ~30 m, USA (public domain). Canada HRDEM: lidar DTM at 1 m, then 2 m, where flown, Canada (Open Government Licence - Canada). Copernicus GLO-30: global but a SURFACE model - buildings and trees are in the heights, so building massing seated on it stands too high (use only where nothing else covers the site). Each is read straight from its public bucket, no key. A source with no data at the site gives flat ground and says so in the Report. Optional; default GEDTM30.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">7cd37ee9-300c-4f89-991a-386fa3b40c81</item>
-                        <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Terrain Source</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Terrain Source</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Options" type_name="gh_string" type_code="10">GEDTM30
+                        <chunk name="InputParam" index="3">
+                          <items count="7">
+                            <item name="Description" type_name="gh_string" type_code="10">Half-size (m) of the terrain (and of the ground zones on it). Make it cover the whole CFD domain floor; the inlet z0 is read over the 3 km BEYOND it. Optional; 0 or unset = 2 x Radius.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">9c70c8f0-8034-4596-a7f5-f8c72f0cf87d</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Terrain Radius</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TR</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">54ad85a7-0850-4599-bcf6-25d70daeab3e</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>-96</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>-72</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="1">
+                                        <item name="number" type_name="gh_double" type_code="6">0</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="4">
+                          <items count="9">
+                            <item name="Description" type_name="gh_string" type_code="10">Where the buildings come from. Global Building Atlas: LoD1 footprints worldwide with heights PREDICTED by a model (RMSE 1.5-8.9 m; TUM, CC BY-NC 4.0 — non-commercial use), read straight from the published tiles. OpenStreetMap: mapped footprints with the height tag or building:levels x 3 m, else the Fallback Height (ODbL; via the public Overpass mirrors, which can queue for minutes). Overture Maps: the newest release's building footprints (conflated from OpenStreetMap, Microsoft ML Buildings, Esri Community Maps, Google Open Buildings and others), with the height it states or num_floors x 3 m, else the Fallback Height - many buildings carry neither, so check Height Sources (ODbL-1.0 for the theme; the contributing datasets keep their own terms, Esri and Google CC BY 4.0; credit: (c) OpenStreetMap contributors, Overture Maps Foundation), read straight from the published files. 3DBAG: the Netherlands only, heights MEASURED in the national AHN point cloud, one mesh per roof part (LoD1.3: a building is split where its roof steps) - the best choice there (CC BY 4.0; credit: (c) 3DBAG by tudelft3d and 3DGI). The height KIND of every building is on its mesh and in the report.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">cc2692cd-9f67-4712-a333-ea422190b299</item>
+                            <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Building Source</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Src</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Options" type_name="gh_string" type_code="10">Global Building Atlas
+OpenStreetMap
+Overture Maps
+3DBAG (Netherlands)</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="Value" type_name="gh_string" type_code="10">Global Building Atlas</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>-48</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>-24</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="null_string" type_name="gh_bool" type_code="1">false</item>
+                                        <item name="string" type_name="gh_string" type_code="10">Global Building Atlas</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="5">
+                          <items count="9">
+                            <item name="Description" type_name="gh_string" type_code="10">Where the ground comes from. GEDTM30: global bare-earth model, 30 m (CC BY 4.0) - the default. Auto: the regional bare-earth model that covers the site (Canada HRDEM, else USGS 3DEP), else GEDTM30. USGS 3DEP: the 1 m lidar DEM where a project covers the site, else ~10 m, then ~30 m, USA (public domain). Canada HRDEM: lidar DTM at 1 m, then 2 m, where flown, Canada (Open Government Licence - Canada). Copernicus GLO-30: global but a SURFACE model - buildings and trees are in the heights, so building massing seated on it stands too high (use only where nothing else covers the site). Each is read straight from its public bucket, no key. A source with no data at the site gives flat ground and says so in the Report. Optional; default GEDTM30.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">d117df89-d3a2-4112-a882-893941750477</item>
+                            <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Terrain Source</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TSrc</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Options" type_name="gh_string" type_code="10">GEDTM30
 Auto (best bare-earth)
 USGS 3DEP
 Canada HRDEM
@@ -1644,494 +1612,836 @@ Estonia DTM 5 m
 Tasmania 2 m DEM
 Copernicus GLO-30 (surface model)
 GEM-15 terrain model</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                        <item name="Value" type_name="gh_string" type_code="10">GEDTM30</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>90</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>105</Y>
-                            </item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="Value" type_name="gh_string" type_code="10">GEDTM30</item>
                           </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                          </items>
-                          <chunks count="1">
-                            <chunk name="Branch" index="0">
+                          <chunks count="2">
+                            <chunk name="Attributes">
                               <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>0</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>24</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
                                 <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                               </items>
                               <chunks count="1">
-                                <chunk name="Item" index="0">
+                                <chunk name="Branch" index="0">
                                   <items count="2">
-                                    <item name="null_string" type_name="gh_bool" type_code="1">false</item>
-                                    <item name="string" type_name="gh_string" type_code="10">GEDTM30</item>
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                                   </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="null_string" type_name="gh_bool" type_code="1">false</item>
+                                        <item name="string" type_name="gh_string" type_code="10">GEDTM30</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
                                 </chunk>
                               </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_input" index="9">
-                      <items count="8">
-                        <item name="Description" type_name="gh_string" type_code="10">Press to fetch every selected layer in the background — the canvas stays live. One press is one attempt: a Fetch held true by a wired toggle does not retry a failed fetch on every recompute. A press on a site already in the cache downloads it anew (the cached answer stays on the outputs until the new one lands). Right-click to cancel, or to refresh from the sources.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">8598c7e0-38a4-4c56-a0e5-fe967eb7e492</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Fetch</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Fetch</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
-                        <item name="Source" index="0" type_name="gh_guid" type_code="9">89098318-dfdc-4e83-92fe-23a0583f6156</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Value" type_name="gh_bool" type_code="1">false</item>
-                      </items>
-                      <chunks count="2">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>270</X>
-                              <Y>120</Y>
-                              <W>84</W>
-                              <H>30</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>313.5</X>
-                              <Y>135</Y>
-                            </item>
+                        <chunk name="InputParam" index="6">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Height (m) given to a building whose source states no height or storeys. Such buildings are labelled 'fallback' in the report and on the mesh. 0 = leave them out. Optional; default 9 (three storeys).</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8751f913-a4f4-4af1-9e4d-87c68a33fe29</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Fallback Height</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Hf</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
-                        </chunk>
-                        <chunk name="PersistentData">
-                          <items count="1">
-                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                          </items>
-                          <chunks count="1">
-                            <chunk name="Branch" index="0">
+                          <chunks count="2">
+                            <chunk name="Attributes">
                               <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>48</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>72</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
                                 <item name="Count" type_name="gh_int32" type_code="3">1</item>
-                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                               </items>
                               <chunks count="1">
-                                <chunk name="Item" index="0">
-                                  <items count="1">
-                                    <item name="boolean" type_name="gh_bool" type_code="1">false</item>
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
                                   </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="1">
+                                        <item name="number" type_name="gh_double" type_code="6">9</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
                                 </chunk>
                               </chunks>
                             </chunk>
                           </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="0">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">One closed mesh per building, seated on the terrain (roof = median ground + height; the base reaches 20 m below the lowest ground under it so it pierces the terrain, or stands on z = 0 without terrain). Each mesh carries its height, height kind and source id (OSM or Overture) as user strings. Plug into the wind case's Buildings.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">f22fae19-72e6-4321-b03a-551a50bcf939</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Buildings</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Buildings</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-150</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-140</Y>
-                            </item>
+                        <chunk name="InputParam" index="7">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Model plane the location maps to (X = east, Y = north). Optional; default the Earth Anchor Point's plane when the site comes from it, else the world XY origin.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">1db48139-bd0c-4437-9349-8c952a2ddae0</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Anchor</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Plane</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>96</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>120</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="1">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Height (m) above the median ground per building, index-aligned with Buildings.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">f7a7258e-542c-4256-923d-bd13d470f878</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Building Heights</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Building Heights</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-130</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-120</Y>
-                            </item>
+                        <chunk name="InputParam" index="8">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Wind directions (meteorological degrees, wind FROM, clockwise from north) to report the upstream z0 for. Wire the same list into ABL's Wind Directions. Optional; default the eight compass points.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">7cd37ee9-300c-4f89-991a-386fa3b40c81</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Wind Directions</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>144</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>168</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="2">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Where each height came from, index-aligned with Buildings: predicted (Global Building Atlas), osm:height (a mapped height), osm:levels (storeys x 3 m), overture:height or overture:levels (Overture Maps: stated height, or num_floors x 3 m) or fallback (your Fallback Height).</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">c7f8f422-c2de-41f9-958f-4b0759310a3f</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Height Sources</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Height Sources</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-110</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-100</Y>
-                            </item>
+                        <chunk name="InputParam" index="9">
+                          <items count="8">
+                            <item name="Description" type_name="gh_string" type_code="10">Press to fetch every selected layer in the background — the canvas stays live. One press is one attempt: a Fetch held true by a wired toggle does not retry a failed fetch on every recompute. A press on a site already in the cache downloads it anew (the cached answer stays on the outputs until the new one lands). Right-click to cancel, or to refresh from the sources.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8598c7e0-38a4-4c56-a0e5-fe967eb7e492</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Fetch</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Fetch</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">89098318-dfdc-4e83-92fe-23a0583f6156</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Value" type_name="gh_bool" type_code="1">false</item>
                           </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>321</X>
+                                  <Y>192</Y>
+                                  <W>33</W>
+                                  <H>48</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>339</X>
+                                  <Y>216</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="1">
+                                        <item name="boolean" type_name="gh_bool" type_code="1">false</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="3">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Bare-earth terrain mesh (GEDTM30), elevation RELATIVE to the ground at the location. Empty when the Terrain layer is off or the DTM host was unreachable (then the report says so and everything stands on flat ground).</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">5f0a6eba-0c14-43e6-a513-14a967afddb3</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Terrain</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Terrain</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-90</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-80</Y>
-                            </item>
+                        <chunk name="OutputParam" index="0">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">One closed mesh per building (3DBAG: per roof part), seated on the terrain (roof = median ground + height; the base reaches 20 m below the lowest ground under it so it pierces the terrain, or stands on z = 0 without terrain). Each mesh carries its height, height kind and source id (OSM, Overture or 3DBAG) as user strings. Plug into the wind case's Buildings.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f22fae19-72e6-4321-b03a-551a50bcf939</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Buildings</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Bldg</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-240</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-230</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="4">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Absolute elevation (m above sea level) of the ground at the location — the terrain's z = 0.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">5e7c2751-d0d3-47fc-963d-d727b6bd7d67</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Site Elevation</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Site Elevation</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-70</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-60</Y>
-                            </item>
+                        <chunk name="OutputParam" index="1">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Height (m) above the median ground per building, index-aligned with Buildings.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f7a7258e-542c-4256-923d-bd13d470f878</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Building Heights</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">H</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-220</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-210</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="5">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Tree crown volumes, one mesh per cluster of the canopy map (4 m columns from 0.41 x tree height to the top) and one per mapped OSM tree the map has no crown over. Plug into the Tree component's Geometry, one Tree per crown.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">2393e5f6-e2a9-48fa-af56-96fecde3bdff</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Tree Crowns</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Tree Crowns</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-50</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-40</Y>
-                            </item>
+                        <chunk name="OutputParam" index="2">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Where each height came from, index-aligned with Buildings: predicted (Global Building Atlas), osm:height (a mapped height), osm:levels (storeys x 3 m), overture:height or overture:levels (Overture Maps: stated height, or num_floors x 3 m), 3dbag:height (measured) or fallback (your Fallback Height).</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">c7f8f422-c2de-41f9-958f-4b0759310a3f</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Height Sources</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">HSrc</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-200</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-190</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="6">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Every mapped OSM tree (natural=tree, and tree_row every 8 m) at its ground point, whether or not it got its own crown.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">36fb0685-f83e-425c-a10d-a4e8ae92baa1</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Tree Points</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Tree Points</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-30</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>-20</Y>
-                            </item>
+                        <chunk name="OutputParam" index="3">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Bare-earth terrain mesh (GEDTM30), elevation RELATIVE to the ground at the location. Empty when the Terrain layer is off or the DTM host was unreachable (then the report says so and everything stands on flat ground).</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">5f0a6eba-0c14-43e6-a513-14a967afddb3</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Terrain</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">T</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-180</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-170</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="7">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Height (m) per tree point: the mapped height tag, else 10 m. Index-aligned with Tree Points.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">9ad0c479-bbed-4d5d-811a-c7e22f376cb1</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Tree Heights</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Tree Heights</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>-10</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>0</Y>
-                            </item>
+                        <chunk name="OutputParam" index="4">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Bare-earth terrain mesh with classified water triangles removed (when Fetch land cover is on). Plug into MRT Surface (Ground) alongside Water Terrain → MRT Surface (Water), or into Brep Grid Points / Analysis Grid so comfort sensors stay on dry land. Equals Terrain when the site has no water or Fetch land cover is off.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">86f61ffa-6772-4dd7-972d-4c3a66099480</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Land Terrain</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Land</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-160</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-150</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="8">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The terrain split by land use (WorldCover), one mesh per region and class, coloured by z0 on the fixed Davenport scale. Inside Radius the ground is read by the RESOLVED table (built = the street between the meshed buildings, 0.03 m; tree = forest floor under a fetched crown, 0.1 m), beyond it by the upstream one. Wire with Roughness Lengths and Land Cover into Ground Roughness.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">8df9d657-ba44-4ccd-a55e-5c0db005287d</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Ground Zones</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Ground Zones</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>10</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>20</Y>
-                            </item>
+                        <chunk name="OutputParam" index="5">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Water-body triangles classified on the terrain (ESA WorldCover class 80: ocean, lakes, rivers, canals), as one mesh. Plug into MRT Surface (Type = Water). Empty when the site has no water or Fetch land cover is off.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">93839ca4-b846-4233-b17c-d8481ab8af92</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Water Terrain</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Water</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-140</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-130</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="9">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">z0 (m) per ground zone, index-aligned with Ground Zones.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">927bf79c-66e5-46f4-b6c7-76c5a9ddd58b</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Roughness Lengths</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Roughness Lengths</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>30</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>40</Y>
-                            </item>
+                        <chunk name="OutputParam" index="6">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Absolute elevation (m above sea level) of the ground at the location — the terrain's z = 0.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">5e7c2751-d0d3-47fc-963d-d727b6bd7d67</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Site Elevation</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Elev</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-120</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-110</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="10">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Zone name per ground zone (region_class, e.g. core_built, ring_water), index-aligned with Ground Zones — usable as Ground Roughness' Names.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">4a19ee4f-b88a-462e-b872-5fd614292489</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Land Cover</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Land Cover</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>50</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>60</Y>
-                            </item>
+                        <chunk name="OutputParam" index="7">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The terrain split by land use (WorldCover), one mesh per region and class, coloured by z0 on the fixed Davenport scale. Inside Radius the ground is read by the RESOLVED table (built = the street between the meshed buildings, 0.03 m; tree = forest floor under a fetched crown, 0.1 m), beyond it by the upstream one. Wire with Roughness Lengths and Land Cover into Ground Roughness.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8df9d657-ba44-4ccd-a55e-5c0db005287d</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Ground Zone Meshes</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Zones</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-100</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-90</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="11">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Wind directions (meteorological degrees, wind FROM, clockwise from north) to report the upstream z0 for. Wire the same list into ABL's Wind Directions. Optional; default the eight compass points.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">2962eb7c-eca9-4346-8ac5-32695b3ae6d3</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Wind Directions</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Wind Directions</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>70</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>80</Y>
-                            </item>
+                        <chunk name="OutputParam" index="8">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The land-cover zones as Ground Zone objects (mesh, roughness length z0, name): wire into Outdoor Case's Ground Roughness. Ground Zone Meshes is plain meshes for display and carries no z0.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">2695606e-5aee-40a0-a6a9-60837607b822</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Ground Zones</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">GZones</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-80</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-70</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="12">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">Upstream z0 (m) per wind direction: the log-mean of the land cover over the 3 km the wind crosses before the terrain edge, ±15°. Wire into ABL's z0 per Direction. A sector with no classified land (off the WorldCover map) gets the log-mean of the other directions, with a Warning naming it — never a gap, which would shift every later direction's z0.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">07eadffa-d6fc-4bf8-ba3e-7b0581f37801</item>
-                        <item name="Name" type_name="gh_string" type_code="10">z0 per Direction</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">z0 [m]</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>90</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>100</Y>
-                            </item>
+                        <chunk name="OutputParam" index="9">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Zone name per ground zone (region_class, e.g. core_built, ring_water), index-aligned with Ground Zones — usable as Ground Roughness' Names.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">4a19ee4f-b88a-462e-b872-5fd614292489</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Land Cover</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Class</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-60</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-50</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="13">
-                      <items count="6">
-                        <item name="Description" type_name="gh_string" type_code="10">Origin, as JSON: every source, licence, date, count, what was left out and why, and the building heights by KIND.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">13be7085-9371-4fac-a0b4-cd6bea8ffd5c</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Report</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Report</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>110</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>120</Y>
-                            </item>
+                        <chunk name="OutputParam" index="10">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">z0 (m) per ground zone, index-aligned with Ground Zones.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">927bf79c-66e5-46f4-b6c7-76c5a9ddd58b</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Roughness Lengths</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">z0</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-40</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-30</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
-                      </chunks>
-                    </chunk>
-                    <chunk name="param_output" index="14">
-                      <items count="7">
-                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                        <item name="Description" type_name="gh_string" type_code="10">The terrain split by land use (WorldCover), one mesh per region and class, coloured by z0 on the fixed Davenport scale. Inside Radius the ground is read by the RESOLVED table (built = the street between the meshed buildings, 0.03 m; tree = forest floor under a fetched crown, 0.1 m), beyond it by the upstream one. Wire with Roughness Lengths and Land Cover into Ground Roughness.</item>
-                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">2695606e-5aee-40a0-a6a9-60837607b822</item>
-                        <item name="Name" type_name="gh_string" type_code="10">Ground Zones</item>
-                        <item name="NickName" type_name="gh_string" type_code="10">Ground Zones</item>
-                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
-                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                      </items>
-                      <chunks count="1">
-                        <chunk name="Attributes">
-                          <items count="2">
-                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>443</X>
-                              <Y>130</Y>
-                              <W>104</W>
-                              <H>20</H>
-                            </item>
-                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>495</X>
-                              <Y>140</Y>
-                            </item>
+                        <chunk name="OutputParam" index="11">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">The directions z0 per Direction is aligned with.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">2962eb7c-eca9-4346-8ac5-32695b3ae6d3</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Wind Directions</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Dirs</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
                           </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>-20</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>-10</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="12">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Upstream z0 (m) per wind direction: the log-mean of the land cover over the 3 km the wind crosses before the terrain edge, ±15°. Wire into ABL's z0 per Direction. A sector with no classified land (off the WorldCover map) gets the log-mean of the other directions, with a Warning naming it — never a gap, which would shift every later direction's z0.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">07eadffa-d6fc-4bf8-ba3e-7b0581f37801</item>
+                            <item name="Name" type_name="gh_string" type_code="10">z0 per Direction</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">z0 [m]</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>0</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>10</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="13">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Tree crown volumes, one mesh per cluster of the canopy map (4 m columns from 0.41 x tree height to the top) and one per mapped OSM tree the map has no crown over. Plug into the Tree component's Geometry, one Tree per crown.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">2393e5f6-e2a9-48fa-af56-96fecde3bdff</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Crowns</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Crowns</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>20</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>30</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="14">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Every mapped OSM tree (natural=tree, and tree_row every 8 m) at its ground point, whether or not it got its own crown.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">36fb0685-f83e-425c-a10d-a4e8ae92baa1</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Points</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TPts</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>40</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>50</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="15">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Height (m) per tree point: the mapped height tag, else 10 m. Index-aligned with Tree Points.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">9ad0c479-bbed-4d5d-811a-c7e22f376cb1</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Heights</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TH</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>60</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>70</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="16">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Descriptive LAD bands per Tree Crown. Coarse below 1, Medium below 2, Dense otherwise. Use Crown Preset for drag.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f52fa6eb-eafa-42da-bd61-7711ea065a52</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Density</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Density</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>80</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>90</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="17">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Mapped leaf cycle per Tree Crown. Unknown when no leaf cycle is available.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8b56a93f-0e41-4dc1-bd24-dc697656d197</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Type</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">LeafCycle</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>100</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>110</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="18">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Vegetation library analogue per Tree Crown for Trees → Crown Preset. Predicted drag, not a species identification.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">72d6c1e5-1f72-4331-9a7a-a944614ddba2</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Crown Preset</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Preset</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>120</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>130</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="19">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Assumed leaf area density [m²/m³] per Tree Crown from the preset.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">288245fb-a179-4862-aa7f-c4cb33ec0adc</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Leaf Area Density</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">LAD</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>140</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>150</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="20">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Assumed foliage drag coefficient per Tree Crown. Momentum drag per metre is Cd × LAD.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">c932b3c5-3938-4c6e-b01e-da57b083aae7</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Drag Coefficient</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Cd</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>160</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>170</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="21">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Basis for each estimate. LiDAR crown / (crown + ground) return shares below 0.35, below 0.75 and above select sparse, typical and dense presets. At least 20 classified returns required.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">1ad91786-26fc-42d3-91f9-702a59708a2e</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Confidence</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Confidence</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>180</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>190</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="22">
+                          <items count="7">
+                            <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Wire directly to Outdoor Case Trees. One porous region per preset. Use these OR the Trees component to avoid double counting.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">d6ef88e4-e456-4a82-8a8a-3e60f8b264c5</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tree Zones</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TreeZones</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>200</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>210</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="23">
+                          <items count="6">
+                            <item name="Description" type_name="gh_string" type_code="10">Origin, as JSON: every source, licence, date, count, what was left out and why, and the building heights by KIND.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">13be7085-9371-4fac-a0b4-cd6bea8ffd5c</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Report</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Report</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>533</X>
+                                  <Y>220</Y>
+                                  <W>65</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>565.5</X>
+                                  <Y>230</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                          </chunks>
                         </chunk>
                       </chunks>
                     </chunk>
@@ -2296,7 +2606,9 @@ Version 1.24.0.827
 
 Version 1.25.0.827
 
-Version 1.27.0.827</item>
+Version 1.27.0.827
+
+Version 1.28.0.827</item>
                     <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">822f2cba-c209-4c8e-8f7b-aa67382f6426</item>
                     <item name="Name" type_name="gh_string" type_code="10">Deconstruct Weather</item>
@@ -2371,7 +2683,7 @@ Sun Vector</item>
                         <chunk name="InputParam" index="1">
                           <items count="10">
                             <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                            <item name="Description" type_name="gh_string" type_code="10">Slice of the year to output: Year (default), a season, a single month, or hours of the year as one integer or a list of integers (0-8759, as the Hour of Year output writes them; from a text panel a single number 0-16 is read as a period index). Every hourly output is cut to that period's hours, Hour of Year included, so the HOY list can drive UTCI, Sun Hours or any other HOY input for the same hours. Seasons are named by their months (Winter = Dec-Feb), so a southern-hemisphere EPW reads unambiguously. Header values (Latitude, Elevation, ...) are not hourly and are never cut.</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Slice of the year to output: Year (default), a season, a single month, or hours of the year as one integer or a list of integers (1-8760, as the Hour of Year output writes them; from a text panel a single number 0-16 is read as a period index). Every hourly output is cut to that period's hours, Hour of Year included, so the HOY list can drive UTCI or any other 1-based HOY input for the same hours. Seasons are named by their months (Winter = Dec-Feb), so a southern-hemisphere EPW reads unambiguously. Header values (Latitude, Elevation, ...) are not hourly and are never cut.</item>
                             <item name="InstanceGuid" type_name="gh_guid" type_code="9">3b43857f-0cd7-44ab-801c-1090cd8cda26</item>
                             <item name="Multiple" type_name="gh_bool" type_code="1">false</item>
                             <item name="Name" type_name="gh_string" type_code="10">Period</item>
@@ -2592,7 +2904,7 @@ December</item>
                         <chunk name="OutputParam" index="6">
                           <items count="7">
                             <item name="Access" type_name="gh_int32" type_code="3">1</item>
-                            <item name="Description" type_name="gh_string" type_code="10">0-based hour-of-year index, aligned with every other series — feed it to the HOY-driven components.</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Hour of year (1-8760, 1 = 1 January 00:00-01:00), aligned with every other series — feed it to the HOY-driven components.</item>
                             <item name="InstanceGuid" type_name="gh_guid" type_code="9">41cf9169-e229-4829-b538-d217be767aba</item>
                             <item name="Name" type_name="gh_string" type_code="10">Hour of Year</item>
                             <item name="NickName" type_name="gh_string" type_code="10">HOY</item>
@@ -2735,7 +3047,8 @@ December</item>
                       </items>
                     </chunk>
                     <chunk name="param_output" index="0">
-                      <items count="6">
+                      <items count="7">
+                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
                         <item name="Description" type_name="gh_string" type_code="10">Selected hour of year [1-8760].</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">632babd5-cf4a-4869-a79c-9046258094a5</item>
                         <item name="Name" type_name="gh_string" type_code="10">Hour of Year</item>
@@ -3152,7 +3465,8 @@ December</item>
                       </items>
                     </chunk>
                     <chunk name="param_output" index="0">
-                      <items count="6">
+                      <items count="7">
+                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
                         <item name="Description" type_name="gh_string" type_code="10">Selected hour of year [1-8760].</item>
                         <item name="InstanceGuid" type_name="gh_guid" type_code="9">829e2391-ff2b-41b8-9fd9-5f5684c84c98</item>
                         <item name="Name" type_name="gh_string" type_code="10">Hour of Year</item>
